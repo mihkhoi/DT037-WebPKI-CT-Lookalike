@@ -1,0 +1,2 @@
+# Preserve exact byte-for-byte line endings so frozen data/result SHA-256 manifests verify on any OS.
+* -text
