@@ -1,0 +1,12 @@
+{
+  "source_url": "https://wyvern.ct.digicert.com/2026h2/ct/v1/get-entry-and-proof?leaf_index=2275116327&tree_size=2275116391",
+  "requested_at_utc": "2026-12-11T03:39:53.404233+00:00",
+  "retrieved_at_utc": "2026-12-11T03:39:54.057012+00:00",
+  "status": 200,
+  "content_type": "application/json",
+  "etag": null,
+  "attempts": 1,
+  "sha256": "cac81ce0964c157708f3fe4db641de0e919fb45922cecfd809c5c22834d4e1d2",
+  "bytes": 7421,
+  "request_seconds_including_retries": 0.6527753999998822
+}

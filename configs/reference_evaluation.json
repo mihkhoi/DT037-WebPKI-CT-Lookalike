@@ -1,0 +1,40 @@
+{
+  "protocol_version": 1,
+  "created_on": "2026-12-10",
+  "claim_level": "exploratory_reference_study_not_held_out_field_accuracy",
+  "ct_run_id": "20261209T162133_721002Z",
+  "phishtank_snapshot_id": "20261210",
+  "threshold": 0.8,
+  "threshold_status": "inherited_illustrative_threshold_not_retuned",
+  "alias_matching": "exact_after_strip_and_casefold_only",
+  "primary_unit": "unique_normalized_hostname_and_observed_source_brand_pair",
+  "primary_denominator": "all_mapped_pairs_including_catalog_filtered_and_multitarget_hosts",
+  "supplementary_unit": "hostname_with_observed_in_catalog_source_target_set",
+  "end_to_end_url_denominator": "all_raw_source_urls_with_mapped_brand_including_normalization_exclusions",
+  "retrieval_stratum": "snapshot_unambiguous_source_target_hosts_all_observed_reports_map_to_one_catalog_brand",
+  "retrieval_scope": "closed_set_observed_source_target_retrieval_not_phishing_detection_precision",
+  "retrieval_k": [10, 25, 50],
+  "retrieval_catalog_rule": "globally_catalog_matched_hosts_rank_last_but_remain_in_reference_gold",
+  "retrieval_relevance": "independent_observed_source_target_equals_query_brand",
+  "retrieval_ties": "catalog_suppression_flag_then_score_desc_then_hostname_asc",
+  "retrieval_tie_tolerance": 1e-12,
+  "zero_positive_queries": "metrics_null_and_excluded_from_macro_mean_count_reported",
+  "bootstrap": {
+    "seed": 20261210,
+    "replicates": 1000,
+    "cluster": "registered_domain_including_private_PSL_policy",
+    "interval": "95_percentile",
+    "paired": "same_ordered_clusters_and_seed_for_policy_differences"
+  },
+  "ct_review_k": [10, 25, 50],
+  "ct_review_top_groups_per_policy": 50,
+  "ct_field_metrics_without_human_labels": null,
+  "restrictions": [
+    "Other and out-of-catalog source targets are not negative labels.",
+    "Source target labels describe reported URLs, not all content at a hostname.",
+    "No additional source aliases may be inferred from model scores.",
+    "Reference-target mismatch is not automatically a phishing false positive.",
+    "Current snapshots are development/exploration data; bootstrap intervals describe this reference pool.",
+    "No website candidates are contacted and no human review is simulated."
+  ]
+}

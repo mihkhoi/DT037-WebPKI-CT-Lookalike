@@ -1,0 +1,11 @@
+﻿ballot,ca_yes,ca_no,ca_abstain,browser_yes,browser_no,browser_abstain,quorum,published_pass,source
+161,0,14,5,3,0,0,1,0,https://cabforum.org/2016/02/12/ballot-161-notification-of-incorrect-issuance/
+162,19,0,5,4,0,0,1,1,https://cabforum.org/2016/03/16/ballot-162-sunset-of-exceptions/
+163,18,0,1,2,0,0,1,1,https://cabforum.org/2016/03/18/ballot-163-fix-errata-in-ev-guidelines-11.2.1/
+164,19,0,0,3,0,0,1,1,https://cabforum.org/2016/03/31/ballot-164-certificate-serial-number-entropy/
+167,2,1,0,2,0,0,0,0,https://cabforum.org/2016/04/21/ballot-167-baseline-requirements-corrections/
+169,19,0,0,3,0,0,1,1,https://cabforum.org/2016/08/05/ballot-169-revised-validation-requirements/
+170,11,0,1,2,2,0,1,0,https://cabforum.org/2016/06/16/ballot-170-amend-section-5.1-of-baseline-requirements/
+171,13,0,3,1,0,0,1,1,https://cabforum.org/2016/07/01/ballot-171-updating-the-etsi-standards-in-the-cabf-documents/
+173,16,1,0,3,0,0,1,1,https://cabforum.org/2016/07/28/ballot-173-removal-of-requirement-to-cease-use-of-private-key-due-to-incorrect-certificate-info/
+174,21,0,1,3,0,0,1,1,https://cabforum.org/2016/08/29/ballot-174-reform-of-requirements-relating-to-conflict-with-local-laws/

@@ -1,0 +1,16 @@
+{
+  "status": 200,
+  "source_url": "https://wyvern.ct.digicert.com/2026h2/ct/v1/get-sth-consistency?first=2275279174&second=2275279262",
+  "requested_at_utc": "2026-12-11T06:18:45.404104+00:00",
+  "retrieved_at_utc": "2026-12-11T06:18:46.076196+00:00",
+  "sha256": "f33a7d29b509a8fa565c751a59745c8146fdfdf447397321e99940d9d90790b4",
+  "bytes": 863,
+  "request_seconds_including_retries": 0.6720821999997497,
+  "attempts": 1,
+  "headers": {
+    "ETag": null,
+    "Last-Modified": null,
+    "Content-Type": "application/json"
+  },
+  "source_file": "outputs/monitor_verification/20261211T061835_888059Z/state/live/evidence/20261211T061844_090492Z/cycle-1/DigiCert/e550c238eb2b475dab81783d9ee72227/consistency.json"
+}

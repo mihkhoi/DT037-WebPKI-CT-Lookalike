@@ -1,0 +1,13 @@
+{
+  "agreement_gains_and_losses.png": "cd3622ab2fe70d9ccfba21cc57e041fe26ca65f61007fa65f63063a50bbe12ca",
+  "all_gained_and_lost_references.csv": "0681a15b5e346e636b7690ae05f31fe3afe27378a27d0b194ecd7e5300c436c5",
+  "analysis_config.json": "0b13f57afb93c521a19e78c1d9ccf3704d23dda15c94b3ea9c46845267999a90",
+  "pair_signal_diagnostics.csv": "ebdea48163136b1eb8627beca257d603760782b4dcc4fd351fc306a700d91edd",
+  "policy_transition_counts.csv": "e2ba66ab0c02edb85150ad9259d59d694ac80df48e60dcf139647e5291048e2e",
+  "raw_url_signal_diagnostics.csv": "41aa208c0c82aa7520b3e51707c98aad026b48c2c749b0209711e56008b21e01",
+  "READ_ME_FIRST.txt": "4c49fca99ea798b5e3cabcaecd567593f841a18db1572882ee6273283b155bed",
+  "signal_counts.csv": "2692a971734654f3fc934aa7d96c784bb23801a6108baf56f930f1184dcd1601",
+  "target_token_locations.png": "c33dd055aa9728fc75bba6afe0b426a309b9feadc4695f3413dc6908f3f13e48",
+  "tests.log": "5f707dc357c545152bedcd96bc4fc65b1ed83a7dbbb386ab29dac61ac08f496c",
+  "validation.json": "825402830caccd8aa491809eba6bc6762a2dd663fea8cb5351e9146d6f636a74"
+}

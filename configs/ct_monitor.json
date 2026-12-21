@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "alert_policy": "B2",
+  "threshold": 0.8,
+  "initial_tail": 64,
+  "batch_size": 64,
+  "poll_interval_seconds": 10,
+  "request_timeout_seconds": 10,
+  "replay_pause_seconds": 0.8,
+  "replay_capture": "outputs/evidence/dataflow/20261211T033937_773068Z"
+}

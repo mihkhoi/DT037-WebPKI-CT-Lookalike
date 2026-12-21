@@ -1,0 +1,945 @@
+{
+  "schema": 1,
+  "mode": "replay",
+  "exported_at_utc": "2026-12-11T06:24:17.779549+00:00",
+  "metadata": {
+    "fingerprint": "c546842c3366207be42b5eeb64860494921337a2f66b3a8779b546c429ecd0bc",
+    "mode": "replay",
+    "created_at_utc": "2026-12-11T06:20:00.864608+00:00"
+  },
+  "logs": [
+    {
+      "log_id": "yzj3FYl8hKFEX1vB3fvJbvKaWc1HCmkFhbDLFMMUWOc=",
+      "operator": "Cloudflare",
+      "definition": {
+        "description": "Cloudflare Nimbus2026",
+        "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE2FxhT6xq0iCATopC9gStS9SxHHmOKTLeaVNZ661488Aq8tARXQV+6+jB0983v5FkRm4OJxPqu29GJ1iG70Ahow==",
+        "log_id": "yzj3FYl8hKFEX1vB3fvJbvKaWc1HCmkFhbDLFMMUWOc=",
+        "mmd": 86400,
+        "name": "cloudflare_nimbus2026",
+        "operator": "Cloudflare",
+        "state": {
+          "usable": {
+            "timestamp": "2024-11-08T18:00:00Z"
+          }
+        },
+        "state_name": "usable",
+        "temporal_interval": {
+          "end_exclusive": "2027-01-01T00:00:00Z",
+          "start_inclusive": "2026-01-01T00:00:00Z"
+        },
+        "url": "https://ct.cloudflare.com/logs/nimbus2026/"
+      },
+      "first_index": 6884080645,
+      "next_index": 6884080709,
+      "head": {
+        "sha256_root_hash": "4rrU1nAXVp5wRbK9jhi3SX+pdWZDoUjWZxg0fb6W8Iw=",
+        "timestamp": 1796956907339,
+        "tree_head_signature": "BAMARjBEAiBOmfblZumrJqq3b26cTwxrFF+rSaLUqRkB4QEFlj/8XgIgIfVsw0arDrX7EOfXNdeit/AOvvqjYREZPiT6lmN2QBo=",
+        "tree_size": 6884080709
+      },
+      "last_poll_at": "2026-12-11T06:24:10.926807+00:00",
+      "last_error": ""
+    },
+    {
+      "log_id": "wjF+V0UZo0XufzjespBB68fCIVoiv3/Vta12mtkOUs0=",
+      "operator": "DigiCert",
+      "definition": {
+        "description": "DigiCert Wyvern2026h2",
+        "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEenPbSvLeT+zhFBu+pqk8IbhFEs16iCaRIFb1STLDdWzL6XwTdTWcbOzxMTzB3puME5K3rT0PoZyPSM50JxgjmQ==",
+        "log_id": "wjF+V0UZo0XufzjespBB68fCIVoiv3/Vta12mtkOUs0=",
+        "mmd": 86400,
+        "name": "digicert_wyvern2026h2",
+        "operator": "DigiCert",
+        "state": {
+          "usable": {
+            "timestamp": "2024-11-08T00:00:00Z"
+          }
+        },
+        "state_name": "usable",
+        "temporal_interval": {
+          "end_exclusive": "2027-01-01T00:00:00Z",
+          "start_inclusive": "2026-07-01T00:00:00Z"
+        },
+        "url": "https://wyvern.ct.digicert.com/2026h2/"
+      },
+      "first_index": 2275116327,
+      "next_index": 2275116519,
+      "head": {
+        "sha256_root_hash": "RJMMVG4YOiWotp4wkF9BQwOLJOrk3IrnFqLP1daWImk=",
+        "timestamp": 1796960402752,
+        "tree_head_signature": "BAMARzBFAiBo3n30P2WXby4dsiVk261+Hx+kAtlhpZzbiQYLvsmakgIhAPwm5uCvEOxIVNPpZF4RZKwTUof2ihKTk9a19FNCcPYq",
+        "tree_size": 2275116569
+      },
+      "last_poll_at": "2026-12-11T06:24:13.629530+00:00",
+      "last_error": ""
+    },
+    {
+      "log_id": "1219ENGn9XfCx+lf1wC/+YLJM1pl4dCzAXMXwMjFaXc=",
+      "operator": "Google",
+      "definition": {
+        "description": "Google Argon2026h2",
+        "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEKjpni/66DIYrSlGK6Rf+e6F2c/28ZUvDJ79N81+gyimAESAyeNZ++TRgjHWg9TVQnKHTSU0T1TtqDupFnSQTIg==",
+        "log_id": "1219ENGn9XfCx+lf1wC/+YLJM1pl4dCzAXMXwMjFaXc=",
+        "mmd": 86400,
+        "name": "google_argon2026h2",
+        "operator": "Google",
+        "state": {
+          "readonly": {
+            "final_tree_head": {
+              "sha256_root_hash": "y/1N4/rB/Ziykeo4ouNW+YI1fByDVKL8XmJXZNTerzU=",
+              "tree_size": 3501950757
+            },
+            "timestamp": "2026-11-13T17:30:00Z"
+          }
+        },
+        "state_name": "readonly",
+        "temporal_interval": {
+          "end_exclusive": "2027-01-01T00:00:00Z",
+          "start_inclusive": "2026-07-01T00:00:00Z"
+        },
+        "url": "https://ct.googleapis.com/logs/us1/argon2026h2/"
+      },
+      "first_index": 3501950693,
+      "next_index": 3501950757,
+      "head": {
+        "sha256_root_hash": "y/1N4/rB/Ziykeo4ouNW+YI1fByDVKL8XmJXZNTerzU=",
+        "timestamp": 1796959879500,
+        "tree_head_signature": "BAMARzBFAiEAsTRc3BlqYu1/0+ixK1X9C+LkJE9wcW6ogwMfxE3oVKgCIHJSaR/lWbuEPpp2fzDn/FgEOcTG9GsXc3bmK9ibz0qP",
+        "tree_size": 3501950757
+      },
+      "last_poll_at": "2026-12-11T06:24:10.060541+00:00",
+      "last_error": ""
+    }
+  ],
+  "alerts": [
+    {
+      "id": "03d1d1c7aa9055e953d83b00",
+      "policy": "B2",
+      "domain_ascii": "zf0.userdatafunctions.fabric.microsoft-int.com",
+      "brand": "Microsoft",
+      "score": 0.9428571428571428,
+      "reason": "unicode_registered_jaro_winkler",
+      "first_seen_at": "2026-12-11T06:20:01.022371+00:00",
+      "last_seen_at": "2026-12-11T06:20:01.022371+00:00",
+      "occurrences": 1,
+      "first_log_id": "1219ENGn9XfCx+lf1wC/+YLJM1pl4dCzAXMXwMjFaXc=",
+      "first_leaf_index": 3501950700,
+      "first_dns_name": "*.zf0.userdatafunctions.fabric.microsoft-int.com",
+      "state": "reviewed",
+      "revision": 1,
+      "first_observation": {
+        "ct_timestamp_utc": "2026-11-12T16:28:04.351000+00:00",
+        "dns_name": "*.zf0.userdatafunctions.fabric.microsoft-int.com",
+        "normalized": {
+          "domain_ascii": "zf0.userdatafunctions.fabric.microsoft-int.com",
+          "domain_unicode": "zf0.userdatafunctions.fabric.microsoft-int.com",
+          "is_idn": false,
+          "is_wildcard": true,
+          "label_ascii": "microsoft-int",
+          "label_unicode": "microsoft-int",
+          "registered_domain": "microsoft-int.com",
+          "subdomain": "zf0.userdatafunctions.fabric",
+          "suffix": "com"
+        },
+        "provenance": {
+          "attempts": 1,
+          "bytes": 195367,
+          "consistency_status": "not_available_in_archived_capture",
+          "content_type": "application/json",
+          "entry_count": 27,
+          "etag": null,
+          "leaf_inclusion_verified": false,
+          "leaf_index": 3501950700,
+          "mode": "replay",
+          "original_retrieved_at_utc": "2026-12-11T03:39:41.711335+00:00",
+          "proof_files": {
+            "3501950693": "outputs/evidence/dataflow/20261211T033937_773068Z/raw/Google/cycle-1/proof_3501950693.json"
+          },
+          "proved_indices": [
+            3501950693
+          ],
+          "received_at_utc": "2026-12-11T06:20:01.008898+00:00",
+          "request_seconds_including_retries": 2.048000000000684,
+          "requested_at_utc": "2026-12-11T03:39:39.663333+00:00",
+          "retrieved_at_utc": "2026-12-11T03:39:41.711335+00:00",
+          "sha256": "9d42f3da0175148cc81570a5d4f7be3c15c0d4f2c92bb696b3d3d2a0ffa9daf5",
+          "source_capture": "D:\\Code\\an toan va bao mat he thong thong tin\\dt037-tu-lam\\outputs\\evidence\\dataflow\\20261211T033937_773068Z",
+          "source_file": "outputs/evidence/dataflow/20261211T033937_773068Z/raw/Google/cycle-1/entries_3501950693_3501950756.json",
+          "source_url": "https://ct.googleapis.com/logs/us1/argon2026h2/ct/v1/get-entries?start=3501950693&end=3501950756",
+          "start_index": 3501950693,
+          "status": 200,
+          "sth_file": "outputs/evidence/dataflow/20261211T033937_773068Z/raw/Google/cycle-1/sth.json",
+          "sth_signature_verified": true,
+          "timing_scope": "offline replay processing, not original network/issuance delay"
+        },
+        "receive_to_score_seconds": 0.004654200000004494,
+        "received_at_utc": "2026-12-11T06:20:01.008898+00:00",
+        "scored_at_utc": "2026-12-11T06:20:01.013566+00:00",
+        "scores": {
+          "B0": {
+            "brand": "Microsoft",
+            "brand_comparison": "microsoft",
+            "brand_domain": "microsoft.com",
+            "candidate_comparison": "microsoft-int",
+            "catalog_domain_match": false,
+            "matched_subdomain": "",
+            "policy": "B0",
+            "priority_score": 0.6923076923076923,
+            "reason": "registered_levenshtein",
+            "registered_jaro_winkler": 0,
+            "registered_levenshtein": 0.6923076923076923,
+            "subdomain_signal": 0
+          },
+          "B1": {
+            "brand": "Microsoft",
+            "brand_comparison": "microsoft",
+            "brand_domain": "microsoft.com",
+            "candidate_comparison": "microsoft-int",
+            "catalog_domain_match": false,
+            "matched_subdomain": "",
+            "policy": "B1",
+            "priority_score": 0.9384615384615385,
+            "reason": "registered_jaro_winkler",
+            "registered_jaro_winkler": 0.9384615384615385,
+            "registered_levenshtein": 0.6923076923076923,
+            "subdomain_signal": 0
+          },
+          "B1_S": {
+            "brand": "Microsoft",
+            "brand_comparison": "microsoft",
+            "brand_domain": "microsoft.com",
+            "candidate_comparison": "microsoft-int",
+            "catalog_domain_match": false,
+            "matched_subdomain": "",
+            "policy": "B1_S",
+            "priority_score": 0.9384615384615385,
+            "reason": "registered_jaro_winkler",
+            "registered_jaro_winkler": 0.9384615384615385,
+            "registered_levenshtein": 0.6923076923076923,
+            "subdomain_signal": 0
+          },
+          "B1_U": {
+            "brand": "Microsoft",
+            "brand_comparison": "rnicrosoft",
+            "brand_domain": "microsoft.com",
+            "candidate_comparison": "rnicrosoft-int",
+            "catalog_domain_match": false,
+            "matched_subdomain": "",
+            "policy": "B1_U",
+            "priority_score": 0.9428571428571428,
+            "reason": "unicode_registered_jaro_winkler",
+            "registered_jaro_winkler": 0.9428571428571428,
+            "registered_levenshtein": 0.7142857142857143,
+            "subdomain_signal": 0
+          },
+          "B2": {
+            "brand": "Microsoft",
+            "brand_comparison": "rnicrosoft",
+            "brand_domain": "microsoft.com",
+            "candidate_comparison": "rnicrosoft-int",
+            "catalog_domain_match": false,
+            "matched_subdomain": "",
+            "policy": "B2",
+            "priority_score": 0.9428571428571428,
+            "reason": "unicode_registered_jaro_winkler",
+            "registered_jaro_winkler": 0.9428571428571428,
+            "registered_levenshtein": 0.7142857142857143,
+            "subdomain_signal": 0
+          }
+        }
+      }
+    },
+    {
+      "id": "081bdbe225a747b8de802372",
+      "policy": "B2",
+      "domain_ascii": "auto-s1354050ma9-pbi-kv-httpszonef0.zf0.w.api.fabric.microsoft-int.com",
+      "brand": "Microsoft",
+      "score": 0.9428571428571428,
+      "reason": "unicode_registered_jaro_winkler",
+      "first_seen_at": "2026-12-11T06:20:01.022371+00:00",
+      "last_seen_at": "2026-12-11T06:20:01.022371+00:00",
+      "occurrences": 1,
+      "first_log_id": "1219ENGn9XfCx+lf1wC/+YLJM1pl4dCzAXMXwMjFaXc=",
+      "first_leaf_index": 3501950700,
+      "first_dns_name": "auto-s1354050ma9-pbi-kv-HttpsZonef0.zf0.w.api.fabric.microsoft-int.com",
+      "state": "new",
+      "revision": 0,
+      "first_observation": {
+        "ct_timestamp_utc": "2026-11-12T16:28:04.351000+00:00",
+        "dns_name": "auto-s1354050ma9-pbi-kv-HttpsZonef0.zf0.w.api.fabric.microsoft-int.com",
+        "normalized": {
+          "domain_ascii": "auto-s1354050ma9-pbi-kv-httpszonef0.zf0.w.api.fabric.microsoft-int.com",
+          "domain_unicode": "auto-s1354050ma9-pbi-kv-httpszonef0.zf0.w.api.fabric.microsoft-int.com",
+          "is_idn": false,
+          "is_wildcard": false,
+          "label_ascii": "microsoft-int",
+          "label_unicode": "microsoft-int",
+          "registered_domain": "microsoft-int.com",
+          "subdomain": "auto-s1354050ma9-pbi-kv-httpszonef0.zf0.w.api.fabric",
+          "suffix": "com"
+        },
+        "provenance": {
+          "attempts": 1,
+          "bytes": 195367,
+          "consistency_status": "not_available_in_archived_capture",
+          "content_type": "application/json",
+          "entry_count": 27,
+          "etag": null,
+          "leaf_inclusion_verified": false,
+          "leaf_index": 3501950700,
+          "mode": "replay",
+          "original_retrieved_at_utc": "2026-12-11T03:39:41.711335+00:00",
+          "proof_files": {
+            "3501950693": "outputs/evidence/dataflow/20261211T033937_773068Z/raw/Google/cycle-1/proof_3501950693.json"
+          },
+          "proved_indices": [
+            3501950693
+          ],
+          "received_at_utc": "2026-12-11T06:20:01.008898+00:00",
+          "request_seconds_including_retries": 2.048000000000684,
+          "requested_at_utc": "2026-12-11T03:39:39.663333+00:00",
+          "retrieved_at_utc": "2026-12-11T03:39:41.711335+00:00",
+          "sha256": "9d42f3da0175148cc81570a5d4f7be3c15c0d4f2c92bb696b3d3d2a0ffa9daf5",
+          "source_capture": "D:\\Code\\an toan va bao mat he thong thong tin\\dt037-tu-lam\\outputs\\evidence\\dataflow\\20261211T033937_773068Z",
+          "source_file": "outputs/evidence/dataflow/20261211T033937_773068Z/raw/Google/cycle-1/entries_3501950693_3501950756.json",
+          "source_url": "https://ct.googleapis.com/logs/us1/argon2026h2/ct/v1/get-entries?start=3501950693&end=3501950756",
+          "start_index": 3501950693,
+          "status": 200,
+          "sth_file": "outputs/evidence/dataflow/20261211T033937_773068Z/raw/Google/cycle-1/sth.json",
+          "sth_signature_verified": true,
+          "timing_scope": "offline replay processing, not original network/issuance delay"
+        },
+        "receive_to_score_seconds": 0.004482800000005227,
+        "received_at_utc": "2026-12-11T06:20:01.008898+00:00",
+        "scored_at_utc": "2026-12-11T06:20:01.013394+00:00",
+        "scores": {
+          "B0": {
+            "brand": "Microsoft",
+            "brand_comparison": "microsoft",
+            "brand_domain": "microsoft.com",
+            "candidate_comparison": "microsoft-int",
+            "catalog_domain_match": false,
+            "matched_subdomain": "",
+            "policy": "B0",
+            "priority_score": 0.6923076923076923,
+            "reason": "registered_levenshtein",
+            "registered_jaro_winkler": 0,
+            "registered_levenshtein": 0.6923076923076923,
+            "subdomain_signal": 0
+          },
+          "B1": {
+            "brand": "Microsoft",
+            "brand_comparison": "microsoft",
+            "brand_domain": "microsoft.com",
+            "candidate_comparison": "microsoft-int",
+            "catalog_domain_match": false,
+            "matched_subdomain": "",
+            "policy": "B1",
+            "priority_score": 0.9384615384615385,
+            "reason": "registered_jaro_winkler",
+            "registered_jaro_winkler": 0.9384615384615385,
+            "registered_levenshtein": 0.6923076923076923,
+            "subdomain_signal": 0
+          },
+          "B1_S": {
+            "brand": "Microsoft",
+            "brand_comparison": "microsoft",
+            "brand_domain": "microsoft.com",
+            "candidate_comparison": "microsoft-int",
+            "catalog_domain_match": false,
+            "matched_subdomain": "",
+            "policy": "B1_S",
+            "priority_score": 0.9384615384615385,
+            "reason": "registered_jaro_winkler",
+            "registered_jaro_winkler": 0.9384615384615385,
+            "registered_levenshtein": 0.6923076923076923,
+            "subdomain_signal": 0
+          },
+          "B1_U": {
+            "brand": "Microsoft",
+            "brand_comparison": "rnicrosoft",
+            "brand_domain": "microsoft.com",
+            "candidate_comparison": "rnicrosoft-int",
+            "catalog_domain_match": false,
+            "matched_subdomain": "",
+            "policy": "B1_U",
+            "priority_score": 0.9428571428571428,
+            "reason": "unicode_registered_jaro_winkler",
+            "registered_jaro_winkler": 0.9428571428571428,
+            "registered_levenshtein": 0.7142857142857143,
+            "subdomain_signal": 0
+          },
+          "B2": {
+            "brand": "Microsoft",
+            "brand_comparison": "rnicrosoft",
+            "brand_domain": "microsoft.com",
+            "candidate_comparison": "rnicrosoft-int",
+            "catalog_domain_match": false,
+            "matched_subdomain": "",
+            "policy": "B2",
+            "priority_score": 0.9428571428571428,
+            "reason": "unicode_registered_jaro_winkler",
+            "registered_jaro_winkler": 0.9428571428571428,
+            "registered_levenshtein": 0.7142857142857143,
+            "subdomain_signal": 0
+          }
+        }
+      }
+    },
+    {
+      "id": "e9c4af3533f9cbd26522871e",
+      "policy": "B2",
+      "domain_ascii": "zf0.graphql.fabric.microsoft-int.com",
+      "brand": "Microsoft",
+      "score": 0.9428571428571428,
+      "reason": "unicode_registered_jaro_winkler",
+      "first_seen_at": "2026-12-11T06:20:01.022371+00:00",
+      "last_seen_at": "2026-12-11T06:20:01.022371+00:00",
+      "occurrences": 1,
+      "first_log_id": "1219ENGn9XfCx+lf1wC/+YLJM1pl4dCzAXMXwMjFaXc=",
+      "first_leaf_index": 3501950700,
+      "first_dns_name": "*.zf0.graphql.fabric.microsoft-int.com",
+      "state": "new",
+      "revision": 0,
+      "first_observation": {
+        "ct_timestamp_utc": "2026-11-12T16:28:04.351000+00:00",
+        "dns_name": "*.zf0.graphql.fabric.microsoft-int.com",
+        "normalized": {
+          "domain_ascii": "zf0.graphql.fabric.microsoft-int.com",
+          "domain_unicode": "zf0.graphql.fabric.microsoft-int.com",
+          "is_idn": false,
+          "is_wildcard": true,
+          "label_ascii": "microsoft-int",
+          "label_unicode": "microsoft-int",
+          "registered_domain": "microsoft-int.com",
+          "subdomain": "zf0.graphql.fabric",
+          "suffix": "com"
+        },
+        "provenance": {
+          "attempts": 1,
+          "bytes": 195367,
+          "consistency_status": "not_available_in_archived_capture",
+          "content_type": "application/json",
+          "entry_count": 27,
+          "etag": null,
+          "leaf_inclusion_verified": false,
+          "leaf_index": 3501950700,
+          "mode": "replay",
+          "original_retrieved_at_utc": "2026-12-11T03:39:41.711335+00:00",
+          "proof_files": {
+            "3501950693": "outputs/evidence/dataflow/20261211T033937_773068Z/raw/Google/cycle-1/proof_3501950693.json"
+          },
+          "proved_indices": [
+            3501950693
+          ],
+          "received_at_utc": "2026-12-11T06:20:01.008898+00:00",
+          "request_seconds_including_retries": 2.048000000000684,
+          "requested_at_utc": "2026-12-11T03:39:39.663333+00:00",
+          "retrieved_at_utc": "2026-12-11T03:39:41.711335+00:00",
+          "sha256": "9d42f3da0175148cc81570a5d4f7be3c15c0d4f2c92bb696b3d3d2a0ffa9daf5",
+          "source_capture": "D:\\Code\\an toan va bao mat he thong thong tin\\dt037-tu-lam\\outputs\\evidence\\dataflow\\20261211T033937_773068Z",
+          "source_file": "outputs/evidence/dataflow/20261211T033937_773068Z/raw/Google/cycle-1/entries_3501950693_3501950756.json",
+          "source_url": "https://ct.googleapis.com/logs/us1/argon2026h2/ct/v1/get-entries?start=3501950693&end=3501950756",
+          "start_index": 3501950693,
+          "status": 200,
+          "sth_file": "outputs/evidence/dataflow/20261211T033937_773068Z/raw/Google/cycle-1/sth.json",
+          "sth_signature_verified": true,
+          "timing_scope": "offline replay processing, not original network/issuance delay"
+        },
+        "receive_to_score_seconds": 0.0048114999999597785,
+        "received_at_utc": "2026-12-11T06:20:01.008898+00:00",
+        "scored_at_utc": "2026-12-11T06:20:01.013723+00:00",
+        "scores": {
+          "B0": {
+            "brand": "Microsoft",
+            "brand_comparison": "microsoft",
+            "brand_domain": "microsoft.com",
+            "candidate_comparison": "microsoft-int",
+            "catalog_domain_match": false,
+            "matched_subdomain": "",
+            "policy": "B0",
+            "priority_score": 0.6923076923076923,
+            "reason": "registered_levenshtein",
+            "registered_jaro_winkler": 0,
+            "registered_levenshtein": 0.6923076923076923,
+            "subdomain_signal": 0
+          },
+          "B1": {
+            "brand": "Microsoft",
+            "brand_comparison": "microsoft",
+            "brand_domain": "microsoft.com",
+            "candidate_comparison": "microsoft-int",
+            "catalog_domain_match": false,
+            "matched_subdomain": "",
+            "policy": "B1",
+            "priority_score": 0.9384615384615385,
+            "reason": "registered_jaro_winkler",
+            "registered_jaro_winkler": 0.9384615384615385,
+            "registered_levenshtein": 0.6923076923076923,
+            "subdomain_signal": 0
+          },
+          "B1_S": {
+            "brand": "Microsoft",
+            "brand_comparison": "microsoft",
+            "brand_domain": "microsoft.com",
+            "candidate_comparison": "microsoft-int",
+            "catalog_domain_match": false,
+            "matched_subdomain": "",
+            "policy": "B1_S",
+            "priority_score": 0.9384615384615385,
+            "reason": "registered_jaro_winkler",
+            "registered_jaro_winkler": 0.9384615384615385,
+            "registered_levenshtein": 0.6923076923076923,
+            "subdomain_signal": 0
+          },
+          "B1_U": {
+            "brand": "Microsoft",
+            "brand_comparison": "rnicrosoft",
+            "brand_domain": "microsoft.com",
+            "candidate_comparison": "rnicrosoft-int",
+            "catalog_domain_match": false,
+            "matched_subdomain": "",
+            "policy": "B1_U",
+            "priority_score": 0.9428571428571428,
+            "reason": "unicode_registered_jaro_winkler",
+            "registered_jaro_winkler": 0.9428571428571428,
+            "registered_levenshtein": 0.7142857142857143,
+            "subdomain_signal": 0
+          },
+          "B2": {
+            "brand": "Microsoft",
+            "brand_comparison": "rnicrosoft",
+            "brand_domain": "microsoft.com",
+            "candidate_comparison": "rnicrosoft-int",
+            "catalog_domain_match": false,
+            "matched_subdomain": "",
+            "policy": "B2",
+            "priority_score": 0.9428571428571428,
+            "reason": "unicode_registered_jaro_winkler",
+            "registered_jaro_winkler": 0.9428571428571428,
+            "registered_levenshtein": 0.7142857142857143,
+            "subdomain_signal": 0
+          }
+        }
+      }
+    },
+    {
+      "id": "f534177658df123313be804e",
+      "policy": "B2",
+      "domain_ascii": "zf0.w.api.fabric.microsoft-int.com",
+      "brand": "Microsoft",
+      "score": 0.9428571428571428,
+      "reason": "unicode_registered_jaro_winkler",
+      "first_seen_at": "2026-12-11T06:20:01.022371+00:00",
+      "last_seen_at": "2026-12-11T06:20:01.022371+00:00",
+      "occurrences": 1,
+      "first_log_id": "1219ENGn9XfCx+lf1wC/+YLJM1pl4dCzAXMXwMjFaXc=",
+      "first_leaf_index": 3501950700,
+      "first_dns_name": "*.zf0.w.api.fabric.microsoft-int.com",
+      "state": "new",
+      "revision": 0,
+      "first_observation": {
+        "ct_timestamp_utc": "2026-11-12T16:28:04.351000+00:00",
+        "dns_name": "*.zf0.w.api.fabric.microsoft-int.com",
+        "normalized": {
+          "domain_ascii": "zf0.w.api.fabric.microsoft-int.com",
+          "domain_unicode": "zf0.w.api.fabric.microsoft-int.com",
+          "is_idn": false,
+          "is_wildcard": true,
+          "label_ascii": "microsoft-int",
+          "label_unicode": "microsoft-int",
+          "registered_domain": "microsoft-int.com",
+          "subdomain": "zf0.w.api.fabric",
+          "suffix": "com"
+        },
+        "provenance": {
+          "attempts": 1,
+          "bytes": 195367,
+          "consistency_status": "not_available_in_archived_capture",
+          "content_type": "application/json",
+          "entry_count": 27,
+          "etag": null,
+          "leaf_inclusion_verified": false,
+          "leaf_index": 3501950700,
+          "mode": "replay",
+          "original_retrieved_at_utc": "2026-12-11T03:39:41.711335+00:00",
+          "proof_files": {
+            "3501950693": "outputs/evidence/dataflow/20261211T033937_773068Z/raw/Google/cycle-1/proof_3501950693.json"
+          },
+          "proved_indices": [
+            3501950693
+          ],
+          "received_at_utc": "2026-12-11T06:20:01.008898+00:00",
+          "request_seconds_including_retries": 2.048000000000684,
+          "requested_at_utc": "2026-12-11T03:39:39.663333+00:00",
+          "retrieved_at_utc": "2026-12-11T03:39:41.711335+00:00",
+          "sha256": "9d42f3da0175148cc81570a5d4f7be3c15c0d4f2c92bb696b3d3d2a0ffa9daf5",
+          "source_capture": "D:\\Code\\an toan va bao mat he thong thong tin\\dt037-tu-lam\\outputs\\evidence\\dataflow\\20261211T033937_773068Z",
+          "source_file": "outputs/evidence/dataflow/20261211T033937_773068Z/raw/Google/cycle-1/entries_3501950693_3501950756.json",
+          "source_url": "https://ct.googleapis.com/logs/us1/argon2026h2/ct/v1/get-entries?start=3501950693&end=3501950756",
+          "start_index": 3501950693,
+          "status": 200,
+          "sth_file": "outputs/evidence/dataflow/20261211T033937_773068Z/raw/Google/cycle-1/sth.json",
+          "sth_signature_verified": true,
+          "timing_scope": "offline replay processing, not original network/issuance delay"
+        },
+        "receive_to_score_seconds": 0.004263199999513745,
+        "received_at_utc": "2026-12-11T06:20:01.008898+00:00",
+        "scored_at_utc": "2026-12-11T06:20:01.013174+00:00",
+        "scores": {
+          "B0": {
+            "brand": "Microsoft",
+            "brand_comparison": "microsoft",
+            "brand_domain": "microsoft.com",
+            "candidate_comparison": "microsoft-int",
+            "catalog_domain_match": false,
+            "matched_subdomain": "",
+            "policy": "B0",
+            "priority_score": 0.6923076923076923,
+            "reason": "registered_levenshtein",
+            "registered_jaro_winkler": 0,
+            "registered_levenshtein": 0.6923076923076923,
+            "subdomain_signal": 0
+          },
+          "B1": {
+            "brand": "Microsoft",
+            "brand_comparison": "microsoft",
+            "brand_domain": "microsoft.com",
+            "candidate_comparison": "microsoft-int",
+            "catalog_domain_match": false,
+            "matched_subdomain": "",
+            "policy": "B1",
+            "priority_score": 0.9384615384615385,
+            "reason": "registered_jaro_winkler",
+            "registered_jaro_winkler": 0.9384615384615385,
+            "registered_levenshtein": 0.6923076923076923,
+            "subdomain_signal": 0
+          },
+          "B1_S": {
+            "brand": "Microsoft",
+            "brand_comparison": "microsoft",
+            "brand_domain": "microsoft.com",
+            "candidate_comparison": "microsoft-int",
+            "catalog_domain_match": false,
+            "matched_subdomain": "",
+            "policy": "B1_S",
+            "priority_score": 0.9384615384615385,
+            "reason": "registered_jaro_winkler",
+            "registered_jaro_winkler": 0.9384615384615385,
+            "registered_levenshtein": 0.6923076923076923,
+            "subdomain_signal": 0
+          },
+          "B1_U": {
+            "brand": "Microsoft",
+            "brand_comparison": "rnicrosoft",
+            "brand_domain": "microsoft.com",
+            "candidate_comparison": "rnicrosoft-int",
+            "catalog_domain_match": false,
+            "matched_subdomain": "",
+            "policy": "B1_U",
+            "priority_score": 0.9428571428571428,
+            "reason": "unicode_registered_jaro_winkler",
+            "registered_jaro_winkler": 0.9428571428571428,
+            "registered_levenshtein": 0.7142857142857143,
+            "subdomain_signal": 0
+          },
+          "B2": {
+            "brand": "Microsoft",
+            "brand_comparison": "rnicrosoft",
+            "brand_domain": "microsoft.com",
+            "candidate_comparison": "rnicrosoft-int",
+            "catalog_domain_match": false,
+            "matched_subdomain": "",
+            "policy": "B2",
+            "priority_score": 0.9428571428571428,
+            "reason": "unicode_registered_jaro_winkler",
+            "registered_jaro_winkler": 0.9428571428571428,
+            "registered_levenshtein": 0.7142857142857143,
+            "subdomain_signal": 0
+          }
+        }
+      }
+    },
+    {
+      "id": "65ac843fcd52de167e0ac108",
+      "policy": "B2",
+      "domain_ascii": "www.goodbean.co",
+      "brand": "Google",
+      "score": 0.8055555555555556,
+      "reason": "unicode_registered_jaro_winkler",
+      "first_seen_at": "2026-12-11T06:24:12.715287+00:00",
+      "last_seen_at": "2026-12-11T06:24:12.715287+00:00",
+      "occurrences": 1,
+      "first_log_id": "wjF+V0UZo0XufzjespBB68fCIVoiv3/Vta12mtkOUs0=",
+      "first_leaf_index": 2275116406,
+      "first_dns_name": "www.goodbean.co",
+      "state": "new",
+      "revision": 0,
+      "first_observation": {
+        "ct_timestamp_utc": "2026-12-11T03:39:50.738000+00:00",
+        "dns_name": "www.goodbean.co",
+        "normalized": {
+          "domain_ascii": "www.goodbean.co",
+          "domain_unicode": "www.goodbean.co",
+          "is_idn": false,
+          "is_wildcard": false,
+          "label_ascii": "goodbean",
+          "label_unicode": "goodbean",
+          "registered_domain": "goodbean.co",
+          "subdomain": "www",
+          "suffix": "co"
+        },
+        "provenance": {
+          "attempts": 1,
+          "bytes": 420582,
+          "consistency_status": "not_available_in_archived_capture",
+          "content_type": "application/json",
+          "entry_count": 64,
+          "etag": null,
+          "leaf_inclusion_verified": false,
+          "leaf_index": 2275116406,
+          "mode": "replay",
+          "original_retrieved_at_utc": "2026-12-11T03:39:59.703199+00:00",
+          "proof_files": {
+            "2275116391": "outputs/evidence/dataflow/20261211T033937_773068Z/raw/DigiCert/cycle-2/proof_2275116391.json"
+          },
+          "proved_indices": [
+            2275116391
+          ],
+          "received_at_utc": "2026-12-11T06:24:12.664111+00:00",
+          "request_seconds_including_retries": 1.4905424999997194,
+          "requested_at_utc": "2026-12-11T03:39:58.212657+00:00",
+          "retrieved_at_utc": "2026-12-11T03:39:59.703199+00:00",
+          "sha256": "61059d041aa6ce7eea727ebdce78054d349932a24644a33143467fa957cb3a6f",
+          "source_capture": "D:\\Code\\an toan va bao mat he thong thong tin\\dt037-tu-lam\\outputs\\evidence\\dataflow\\20261211T033937_773068Z",
+          "source_file": "outputs/evidence/dataflow/20261211T033937_773068Z/raw/DigiCert/cycle-2/entries_2275116391_2275116454.json",
+          "source_url": "https://wyvern.ct.digicert.com/2026h2/ct/v1/get-entries?start=2275116391&end=2275116454",
+          "start_index": 2275116391,
+          "status": 200,
+          "sth_file": "outputs/evidence/dataflow/20261211T033937_773068Z/raw/DigiCert/cycle-2/sth.json",
+          "sth_signature_verified": true,
+          "timing_scope": "offline replay processing, not original network/issuance delay"
+        },
+        "receive_to_score_seconds": 0.014714500000081898,
+        "received_at_utc": "2026-12-11T06:24:12.664111+00:00",
+        "scored_at_utc": "2026-12-11T06:24:12.678839+00:00",
+        "scores": {
+          "B0": {
+            "brand": "Google",
+            "brand_comparison": "google",
+            "brand_domain": "google.com",
+            "candidate_comparison": "goodbean",
+            "catalog_domain_match": false,
+            "matched_subdomain": "",
+            "policy": "B0",
+            "priority_score": 0.5,
+            "reason": "registered_levenshtein",
+            "registered_jaro_winkler": 0,
+            "registered_levenshtein": 0.5,
+            "subdomain_signal": 0
+          },
+          "B1": {
+            "brand": "Google",
+            "brand_comparison": "google",
+            "brand_domain": "google.com",
+            "candidate_comparison": "goodbean",
+            "catalog_domain_match": false,
+            "matched_subdomain": "",
+            "policy": "B1",
+            "priority_score": 0.8055555555555556,
+            "reason": "registered_jaro_winkler",
+            "registered_jaro_winkler": 0.8055555555555556,
+            "registered_levenshtein": 0.5,
+            "subdomain_signal": 0
+          },
+          "B1_S": {
+            "brand": "Google",
+            "brand_comparison": "google",
+            "brand_domain": "google.com",
+            "candidate_comparison": "goodbean",
+            "catalog_domain_match": false,
+            "matched_subdomain": "",
+            "policy": "B1_S",
+            "priority_score": 0.8055555555555556,
+            "reason": "registered_jaro_winkler",
+            "registered_jaro_winkler": 0.8055555555555556,
+            "registered_levenshtein": 0.5,
+            "subdomain_signal": 0
+          },
+          "B1_U": {
+            "brand": "Google",
+            "brand_comparison": "google",
+            "brand_domain": "google.com",
+            "candidate_comparison": "goodbean",
+            "catalog_domain_match": false,
+            "matched_subdomain": "",
+            "policy": "B1_U",
+            "priority_score": 0.8055555555555556,
+            "reason": "unicode_registered_jaro_winkler",
+            "registered_jaro_winkler": 0.8055555555555556,
+            "registered_levenshtein": 0.5,
+            "subdomain_signal": 0
+          },
+          "B2": {
+            "brand": "Google",
+            "brand_comparison": "google",
+            "brand_domain": "google.com",
+            "candidate_comparison": "goodbean",
+            "catalog_domain_match": false,
+            "matched_subdomain": "",
+            "policy": "B2",
+            "priority_score": 0.8055555555555556,
+            "reason": "unicode_registered_jaro_winkler",
+            "registered_jaro_winkler": 0.8055555555555556,
+            "registered_levenshtein": 0.5,
+            "subdomain_signal": 0
+          }
+        }
+      }
+    },
+    {
+      "id": "ef1c914a135ff319ea91314c",
+      "policy": "B2",
+      "domain_ascii": "goodbean.co",
+      "brand": "Google",
+      "score": 0.8055555555555556,
+      "reason": "unicode_registered_jaro_winkler",
+      "first_seen_at": "2026-12-11T06:24:12.715287+00:00",
+      "last_seen_at": "2026-12-11T06:24:12.715287+00:00",
+      "occurrences": 1,
+      "first_log_id": "wjF+V0UZo0XufzjespBB68fCIVoiv3/Vta12mtkOUs0=",
+      "first_leaf_index": 2275116406,
+      "first_dns_name": "goodbean.co",
+      "state": "new",
+      "revision": 0,
+      "first_observation": {
+        "ct_timestamp_utc": "2026-12-11T03:39:50.738000+00:00",
+        "dns_name": "goodbean.co",
+        "normalized": {
+          "domain_ascii": "goodbean.co",
+          "domain_unicode": "goodbean.co",
+          "is_idn": false,
+          "is_wildcard": false,
+          "label_ascii": "goodbean",
+          "label_unicode": "goodbean",
+          "registered_domain": "goodbean.co",
+          "subdomain": "",
+          "suffix": "co"
+        },
+        "provenance": {
+          "attempts": 1,
+          "bytes": 420582,
+          "consistency_status": "not_available_in_archived_capture",
+          "content_type": "application/json",
+          "entry_count": 64,
+          "etag": null,
+          "leaf_inclusion_verified": false,
+          "leaf_index": 2275116406,
+          "mode": "replay",
+          "original_retrieved_at_utc": "2026-12-11T03:39:59.703199+00:00",
+          "proof_files": {
+            "2275116391": "outputs/evidence/dataflow/20261211T033937_773068Z/raw/DigiCert/cycle-2/proof_2275116391.json"
+          },
+          "proved_indices": [
+            2275116391
+          ],
+          "received_at_utc": "2026-12-11T06:24:12.664111+00:00",
+          "request_seconds_including_retries": 1.4905424999997194,
+          "requested_at_utc": "2026-12-11T03:39:58.212657+00:00",
+          "retrieved_at_utc": "2026-12-11T03:39:59.703199+00:00",
+          "sha256": "61059d041aa6ce7eea727ebdce78054d349932a24644a33143467fa957cb3a6f",
+          "source_capture": "D:\\Code\\an toan va bao mat he thong thong tin\\dt037-tu-lam\\outputs\\evidence\\dataflow\\20261211T033937_773068Z",
+          "source_file": "outputs/evidence/dataflow/20261211T033937_773068Z/raw/DigiCert/cycle-2/entries_2275116391_2275116454.json",
+          "source_url": "https://wyvern.ct.digicert.com/2026h2/ct/v1/get-entries?start=2275116391&end=2275116454",
+          "start_index": 2275116391,
+          "status": 200,
+          "sth_file": "outputs/evidence/dataflow/20261211T033937_773068Z/raw/DigiCert/cycle-2/sth.json",
+          "sth_signature_verified": true,
+          "timing_scope": "offline replay processing, not original network/issuance delay"
+        },
+        "receive_to_score_seconds": 0.014574300000276708,
+        "received_at_utc": "2026-12-11T06:24:12.664111+00:00",
+        "scored_at_utc": "2026-12-11T06:24:12.678698+00:00",
+        "scores": {
+          "B0": {
+            "brand": "Google",
+            "brand_comparison": "google",
+            "brand_domain": "google.com",
+            "candidate_comparison": "goodbean",
+            "catalog_domain_match": false,
+            "matched_subdomain": "",
+            "policy": "B0",
+            "priority_score": 0.5,
+            "reason": "registered_levenshtein",
+            "registered_jaro_winkler": 0,
+            "registered_levenshtein": 0.5,
+            "subdomain_signal": 0
+          },
+          "B1": {
+            "brand": "Google",
+            "brand_comparison": "google",
+            "brand_domain": "google.com",
+            "candidate_comparison": "goodbean",
+            "catalog_domain_match": false,
+            "matched_subdomain": "",
+            "policy": "B1",
+            "priority_score": 0.8055555555555556,
+            "reason": "registered_jaro_winkler",
+            "registered_jaro_winkler": 0.8055555555555556,
+            "registered_levenshtein": 0.5,
+            "subdomain_signal": 0
+          },
+          "B1_S": {
+            "brand": "Google",
+            "brand_comparison": "google",
+            "brand_domain": "google.com",
+            "candidate_comparison": "goodbean",
+            "catalog_domain_match": false,
+            "matched_subdomain": "",
+            "policy": "B1_S",
+            "priority_score": 0.8055555555555556,
+            "reason": "registered_jaro_winkler",
+            "registered_jaro_winkler": 0.8055555555555556,
+            "registered_levenshtein": 0.5,
+            "subdomain_signal": 0
+          },
+          "B1_U": {
+            "brand": "Google",
+            "brand_comparison": "google",
+            "brand_domain": "google.com",
+            "candidate_comparison": "goodbean",
+            "catalog_domain_match": false,
+            "matched_subdomain": "",
+            "policy": "B1_U",
+            "priority_score": 0.8055555555555556,
+            "reason": "unicode_registered_jaro_winkler",
+            "registered_jaro_winkler": 0.8055555555555556,
+            "registered_levenshtein": 0.5,
+            "subdomain_signal": 0
+          },
+          "B2": {
+            "brand": "Google",
+            "brand_comparison": "google",
+            "brand_domain": "google.com",
+            "candidate_comparison": "goodbean",
+            "catalog_domain_match": false,
+            "matched_subdomain": "",
+            "policy": "B2",
+            "priority_score": 0.8055555555555556,
+            "reason": "unicode_registered_jaro_winkler",
+            "registered_jaro_winkler": 0.8055555555555556,
+            "registered_levenshtein": 0.5,
+            "subdomain_signal": 0
+          }
+        }
+      }
+    }
+  ],
+  "total_alerts": 6,
+  "truncated": false,
+  "entries": 320,
+  "private_notes_included": false,
+  "research_labels_created": 0,
+  "scope": "operational name-priority decisions and triage states, not phishing ground truth"
+}

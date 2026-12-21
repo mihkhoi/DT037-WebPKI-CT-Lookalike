@@ -1,0 +1,122 @@
+{
+  "executed_at_utc": "2026-12-11T06:29:29.460085+00:00",
+  "protocol": {
+    "protocol_version": 1,
+    "created_on": "2026-12-10",
+    "claim_level": "exploratory_reference_study_not_held_out_field_accuracy",
+    "ct_run_id": "20261209T162133_721002Z",
+    "phishtank_snapshot_id": "20261210",
+    "threshold": 0.8,
+    "threshold_status": "inherited_illustrative_threshold_not_retuned",
+    "alias_matching": "exact_after_strip_and_casefold_only",
+    "primary_unit": "unique_normalized_hostname_and_observed_source_brand_pair",
+    "primary_denominator": "all_mapped_pairs_including_catalog_filtered_and_multitarget_hosts",
+    "supplementary_unit": "hostname_with_observed_in_catalog_source_target_set",
+    "end_to_end_url_denominator": "all_raw_source_urls_with_mapped_brand_including_normalization_exclusions",
+    "retrieval_stratum": "snapshot_unambiguous_source_target_hosts_all_observed_reports_map_to_one_catalog_brand",
+    "retrieval_scope": "closed_set_observed_source_target_retrieval_not_phishing_detection_precision",
+    "retrieval_k": [
+      10,
+      25,
+      50
+    ],
+    "retrieval_catalog_rule": "globally_catalog_matched_hosts_rank_last_but_remain_in_reference_gold",
+    "retrieval_relevance": "independent_observed_source_target_equals_query_brand",
+    "retrieval_ties": "catalog_suppression_flag_then_score_desc_then_hostname_asc",
+    "retrieval_tie_tolerance": 1e-12,
+    "zero_positive_queries": "metrics_null_and_excluded_from_macro_mean_count_reported",
+    "bootstrap": {
+      "seed": 20261210,
+      "replicates": 1000,
+      "cluster": "registered_domain_including_private_PSL_policy",
+      "interval": "95_percentile",
+      "paired": "same_ordered_clusters_and_seed_for_policy_differences"
+    },
+    "ct_review_k": [
+      10,
+      25,
+      50
+    ],
+    "ct_review_top_groups_per_policy": 50,
+    "ct_field_metrics_without_human_labels": null,
+    "restrictions": [
+      "Other and out-of-catalog source targets are not negative labels.",
+      "Source target labels describe reported URLs, not all content at a hostname.",
+      "No additional source aliases may be inferred from model scores.",
+      "Reference-target mismatch is not automatically a phishing false positive.",
+      "Current snapshots are development/exploration data; bootstrap intervals describe this reference pool.",
+      "No website candidates are contacted and no human review is simulated."
+    ]
+  },
+  "protocol_sha256": "93383415b564aabb47c923fb3ad4a51993f95c01716d91f1231783632f18600c",
+  "aliases_sha256": "b360a2529e39613e0bfce69303307a8810d58340a4767124d36241d841e5511f",
+  "input_score_session": "outputs/results/20261209T162133_721002Z/policy_comparison_unicode/20261211T062854_361067Z",
+  "input_score_manifest_sha256": "b6f09135d14918a4a1c5f148489f839832d40dc2619a9bcbb13886d12c2668b2",
+  "reference_source_sha256": {
+    "data/brands.csv": "184272d6e3d2441c75543867131db101b525fd0e8271226d3ce7e947cb09574f",
+    "configs/reference_brand_aliases.csv": "b360a2529e39613e0bfce69303307a8810d58340a4767124d36241d841e5511f",
+    "data/raw/phishtank/20261210/online-valid.csv.gz": "82c6913a783537d46e40168c815abf37186b21810c76e42a7de530fba890393f",
+    "data/raw/phishtank/20261210/metadata.json": "0ca6f0ce26e3e2f49c738194b18550faaf9a33deb7f9dd2dcb80164de032d1cd",
+    "outputs/results/20261209T162133_721002Z/phishtank_20261210/preparation_summary.json": "e7b4f9a54e05a5816abc7a0f5e6e4b2d2fdc0ff04be87a92fd448e0f8fdfc674",
+    "data/processed/phishtank/20261210/phishtank_normalized_urls.csv": "c4fb69c70b6b4e6baa05bf7126bb6081db5614e7c3247dcd9ad4681fb3d4c6da",
+    "data/processed/phishtank/20261210/phishtank_excluded.csv": "cc995a5b5b312559a469ac79d97b80fbbc0f72aecc6a8e0cde2671854334c9b9",
+    "data/raw/public_suffix_list.dat": "722081d75d499e0dda094d86342f7456bef8fac92585ce8c69d34d3ef39ca3fc",
+    "data/raw/public_suffix_list.metadata.json": "be18975d7c482bdd23dc6ad36d7bc75829420ae4c6ba9873178ec6e56c6d6dce",
+    "domain_utils.py": "9fb65b666d3ef88a6fe5f63b79f6bf83187fa044cc01766e33b26d83c7ef2808"
+  },
+  "code_sha256": {
+    "10_evaluate_references.py": "2f1600494d4fbdb060818cb0332f76e0a31c62210aaa10147976d7ecf8d29166",
+    "reference_labels.py": "ba366d4fda91e843dc5032a0d2e9da01ad2d3a0d6b9d4b93e0b7a959634e3d3e",
+    "evaluation_utils.py": "27a4133bfbf7c0f9f80f7155cde38cc670908eecd152516ef30e035568fe56c1",
+    "prepare_ct_review.py": "1b02ff5e4de53c52858645c9660cde953a3a3428ea4844a3b434d979f5593407",
+    "domain_utils.py": "9fb65b666d3ef88a6fe5f63b79f6bf83187fa044cc01766e33b26d83c7ef2808",
+    "scoring_utils.py": "5c4229e139c572b9aa51aa889008af4eb3a755212fc988542459b55753a15b2d",
+    "scoring_unicode_utils.py": "51172a32a51d7439b2a4ff0e1fd93624e36dccda7974304ac2627d2e5283ba61"
+  },
+  "scoring_environment": {
+    "python": "3.14.0 (tags/v3.14.0:ebf955d, Oct  7 2025, 10:15:03) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "packages": {
+      "asn1crypto": "1.5.1",
+      "certifi": "2026.11.20",
+      "cffi": "2.1.1",
+      "charset-normalizer": "3.5.3",
+      "contourpy": "1.4.0",
+      "cryptography": "50.0.2",
+      "cycler": "0.12.1",
+      "filelock": "4.4.1",
+      "fonttools": "4.69.1",
+      "idna": "3.20",
+      "kiwisolver": "1.5.1",
+      "matplotlib": "3.11.2",
+      "numpy": "2.5.5",
+      "packaging": "26.4",
+      "pillow": "13.0.0",
+      "pip": "25.2",
+      "pycparser": "3.12",
+      "pyparsing": "3.3.3",
+      "python-dateutil": "4.0.0",
+      "RapidFuzz": "3.14.6",
+      "requests": "2.34.2",
+      "requests-file": "3.0.1",
+      "tldextract": "5.4.0",
+      "tzdata": "2026.6",
+      "urllib3": "2.8.0"
+    }
+  },
+  "unicode": {
+    "source_url": "https://www.unicode.org/Public/security/latest/confusables.txt",
+    "retrieved_at_utc": "2026-12-10T01:31:36.158158+00:00",
+    "table_version": "18.0.0",
+    "sha256": "6ed3ee967c9dfdf6677d563c9985182fbc50a2efb7d6059cd57b2e2ce18f5b92",
+    "terms_url": "https://www.unicode.org/terms_of_use.html",
+    "mapping_count": 6712,
+    "python_unicode_version": "16.0.0",
+    "idna_version": "3.20",
+    "comparison": "NFD(casefold) -> single-pass mapping -> NFD"
+  },
+  "references_derived_from_predictions": false,
+  "negative_phishing_labels_created": false,
+  "human_review_simulated": false,
+  "held_out_quality_claim": false
+}

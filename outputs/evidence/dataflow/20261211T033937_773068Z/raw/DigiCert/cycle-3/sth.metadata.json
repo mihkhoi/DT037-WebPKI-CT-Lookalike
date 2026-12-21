@@ -1,0 +1,12 @@
+{
+  "source_url": "https://wyvern.ct.digicert.com/2026h2/ct/v1/get-sth",
+  "requested_at_utc": "2026-12-11T03:40:03.842267+00:00",
+  "retrieved_at_utc": "2026-12-11T03:40:04.512857+00:00",
+  "status": 200,
+  "content_type": "application/json",
+  "etag": null,
+  "attempts": 1,
+  "sha256": "9da31b3a37bd7d48fbfdbcb31f54790904521233bc0b7d551b07dfa144e823c6",
+  "bytes": 241,
+  "request_seconds_including_retries": 0.6705893999996988
+}

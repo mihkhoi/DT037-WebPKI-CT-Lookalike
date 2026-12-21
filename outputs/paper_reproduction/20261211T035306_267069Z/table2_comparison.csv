@@ -1,0 +1,5 @@
+﻿browser_threshold,ca_threshold,published_paper_count,public_notice_subset_count
+met,met,167,7
+met,not_met,7,1
+not_met,met,8,1
+not_met,not_met,4,0

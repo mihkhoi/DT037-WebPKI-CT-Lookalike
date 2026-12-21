@@ -1,0 +1,38 @@
+{
+  "task": "independent_lexical_look_alike_review_on_CT_groups",
+  "independent_review_complete": false,
+  "labels_filled": 0,
+  "review_cases": 94,
+  "look_alike_precision_at_k": {
+    "B0": {
+      "10": null,
+      "25": null,
+      "50": null
+    },
+    "B1": {
+      "10": null,
+      "25": null,
+      "50": null
+    },
+    "B1_U": {
+      "10": null,
+      "25": null,
+      "50": null
+    },
+    "B1_S": {
+      "10": null,
+      "25": null,
+      "50": null
+    },
+    "B2": {
+      "10": null,
+      "25": null,
+      "50": null
+    }
+  },
+  "look_alike_ndcg_at_k": null,
+  "field_phishing_precision": null,
+  "time_to_alert": null,
+  "reason": "No completed independent human review; batch scoring is not an alert-latency measurement.",
+  "reference_target_retrieval_metrics_are_separate": true
+}

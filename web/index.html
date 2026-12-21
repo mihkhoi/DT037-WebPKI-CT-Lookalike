@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>
+      DT037 · Giám sát WebPKI
+    </title>
+    <link rel="stylesheet" href="/style.css">
+    <script defer src="/app.js">
+    </script>
+    <script defer src="/monitor.js">
+    </script>
+  </head>
+  <body>
+    <header>
+      <div class="eyebrow">
+        DT037 / NGUYÊN MẪU THỰC NGHIỆM
+      </div>
+      <h1>
+        Giám sát WebPKI
+        &amp;
+        tên miền look-alike
+      </h1>
+      <p>
+        Dữ liệu công khai, điểm có giải thích, hồ sơ có thể truy vết.
+      </p>
+      <nav>
+        <button data-tab="evidence" class="active">
+          01 · Nguồn dữ liệu
+        </button>
+        <button data-tab="score">
+          02 · Giải thích điểm
+        </button>
+        <button data-tab="review">
+          03 · Người phân tích duyệt
+        </button>
+        <button data-tab="monitor">
+          04 · Cảnh báo CT
+        </button>
+      </nav>
+    </header>
+    <main>
+      <div id="message" role="status">
+      </div>
+      <section id="evidence" class="tab">
+        <div class="section-title">
+          <h2>
+            Đi từ dữ liệu gốc đến kết quả
+          </h2>
+          <span class="badge">
+            Đọc dữ liệu đã đóng băng
+          </span>
+        </div>
+        <div id="counts" class="cards">
+        </div>
+        <div class="panel">
+          <h3>
+            Luồng xử lý của đồ án
+          </h3>
+          <ol class="flow">
+            <li>
+              Danh mục log Google
+              <span>
+                Chọn nhà vận hành và lưu phiên bản
+              </span>
+            </li>
+            <li>
+              CT API → bản ghi gốc
+              <span>
+                URL nguồn, thời điểm, chỉ số leaf, SHA-256
+              </span>
+            </li>
+            <li>
+              Chứng thư → SAN DNS
+              <span>
+                Đọc tên đã được ghi trong leaf
+              </span>
+            </li>
+            <li>
+              IDNA + PSL
+              <span>
+                Tách tên đăng ký và tên miền phụ
+              </span>
+            </li>
+            <li>
+              5 phương án xếp hạng
+              <span>
+                Giữ điểm thành phần và lý do
+              </span>
+            </li>
+            <li>
+              Người phân tích duyệt
+              <span>
+                Điểm không thay nhãn của người
+              </span>
+            </li>
+          </ol>
+        </div>
+        <div class="panel">
+          <h3>
+            Một hồ sơ có nguồn thật
+          </h3>
+          <p>
+            Chọn hồ sơ để xem tên gốc, mốc CT, ngày tải và điểm. Các hồ sơ được chọn theo thứ tự bản ghi, không chọn theo điểm cao.
+          </p>
+          <select id="traceChoice" aria-label="Chọn hồ sơ nguồn">
+          </select>
+          <pre id="trace">
+          </pre>
+        </div>
+        <div class="note">
+          Snapshot thực nghiệm và phiên thu mới có số lượng riêng. Chữ ký STH và proof chỉ kiểm các leaf đại diện đã nêu. Chúng không xác nhận tên miền là phishing, không xác minh nội dung website.
+        </div>
+      </section>
+      <section id="score" class="tab" hidden>
+        <div class="section-title">
+          <h2>
+            Vì sao tên miền được xếp điểm như vậy?
+          </h2>
+          <span class="badge">
+            Chỉ xử lý chuỗi · không truy cập website
+          </span>
+        </div>
+        <div class="panel">
+          <form id="scoreForm">
+            <label for="domain">
+              Tên miền cần giải thích
+            </label>
+            <div class="input-row">
+              <input id="domain" value="mail.google.com" maxlength="299" required autocomplete="off" spellcheck="false">
+              <button type="submit">
+                Phân tích
+              </button>
+            </div>
+          </form>
+          <div class="examples">
+            <button data-example="mail.google.com">
+              Miền phụ chính thức
+            </button>
+            <button data-example="goog1e.com">
+              Ví dụ chữ giống nhau
+            </button>
+            <button data-example="google.login-check.com">
+              Ví dụ thương hiệu trong miền phụ
+            </button>
+          </div>
+          <p class="muted">
+            Các chuỗi nhập mẫu chỉ phục vụ giải thích, không phải mẫu thu từ CT và không được thêm vào số liệu thực nghiệm. Chương trình không truy cập website của các tên này.
+          </p>
+        </div>
+        <div id="scoreResult" hidden>
+          <div class="panel">
+            <h3>
+              Tách các thành phần tên miền
+            </h3>
+            <pre id="normalized">
+            </pre>
+          </div>
+          <div class="panel">
+            <h3>
+              So sánh năm phương án
+            </h3>
+            <div class="scroll">
+              <table>
+                <thead>
+                  <tr>
+                    <th>
+                      Phương án
+                    </th>
+                    <th>
+                      Thương hiệu gần nhất
+                    </th>
+                    <th>
+                      Điểm
+                    </th>
+                    <th>
+                      Levenshtein
+                    </th>
+                    <th>
+                      Jaro–Winkler
+                    </th>
+                    <th>
+                      Nhãn phụ
+                    </th>
+                    <th>
+                      Khớp danh mục
+                    </th>
+                    <th>
+                      Cần duyệt (≥ 0,8)
+                    </th>
+                    <th>
+                      Lý do
+                    </th>
+                  </tr>
+                </thead>
+                <tbody id="scoreRows">
+                </tbody>
+              </table>
+            </div>
+            <pre id="scoreDetails">
+            </pre>
+          </div>
+        </div>
+        <div class="note">
+          B0: Levenshtein ASCII · B1: thêm Jaro–Winkler · B1_U: so trên biểu diễn Unicode/skeleton · B1_S: thêm khớp nhãn phụ · B2: kết hợp Unicode và nhãn phụ. Điểm 1 là mức khớp đặc trưng, không phải xác suất độc hại 100%.
+        </div>
+      </section>
+      <section id="review" class="tab" hidden>
+        <div class="section-title">
+          <h2>
+            Duyệt quan hệ tên miền – thương hiệu
+          </h2>
+          <span id="progress" class="badge">
+          </span>
+        </div>
+        <div class="note">
+          Hai phiếu dành cho hai người thật khác nhau. Mỗi người tự duyệt trước khi trao đổi. Giao diện này chỉ hiện câu trả lời của phiếu đang chọn; không hiện điểm xếp hạng trong hồ sơ duyệt. Chọn “Chưa đủ căn cứ” khi chưa kết luận được.
+        </div>
+        <div class="controls">
+          <label>
+            Phiếu
+            <select id="slot">
+              <option>
+                A
+              </option>
+              <option>
+                B
+              </option>
+            </select>
+          </label>
+          <label>
+            Mã người duyệt
+            <input id="reviewerId" placeholder="Mã nhất quán, ví dụ R01" maxlength="80">
+          </label>
+          <label>
+            Tìm hồ sơ
+            <input id="search" placeholder="Thương hiệu / tên miền">
+          </label>
+          <label>
+            <input type="checkbox" id="onlyMissing">
+            Chưa lưu
+          </label>
+          <a id="export" href="/api/export?slot=A" download="my-review.json">
+            Xuất phiếu JSON
+          </a>
+        </div>
+        <div class="review-layout">
+          <aside id="caseList">
+          </aside>
+          <article id="casePanel" class="panel">
+            <p>
+              Chọn một hồ sơ bên trái để xem toàn bộ tên và bằng chứng CT.
+            </p>
+          </article>
+        </div>
+      </section>
+      <section id="monitor" class="tab" hidden>
+        <div id="monitorError" role="status">
+        </div>
+        <div class="section-title">
+          <h2>
+            Hàng đợi cảnh báo CT
+          </h2>
+          <span id="monitorPhase" class="badge">
+            Chưa chạy
+          </span>
+        </div>
+        <div class="note" id="monitorScope">
+          Phát lại bản CT thật đã lưu để demo không cần mạng. Chế độ thu API chỉ đọc các log đang usable. Cảnh báo là yêu cầu xem xét theo B2 ≥ 0,8, chưa phải kết luận phishing.
+        </div>
+        <div class="controls">
+          <label>
+            Nguồn
+            <select id="monitorMode">
+              <option value="replay">
+                Phát lại CT đã lưu · không cần mạng
+              </option>
+              <option value="live">
+                Thu CT từ API công khai · cần mạng
+              </option>
+            </select>
+          </label>
+          <button id="monitorOnce">
+            Đọc tiếp 1 lượt
+          </button>
+          <button id="monitorStart">
+            Chạy
+          </button>
+          <button id="monitorStop" class="secondary">
+            Dừng
+          </button>
+          <button id="monitorRefresh" class="secondary">
+            Làm mới
+          </button>
+          <a id="monitorExport" href="/api/monitor/export?mode=replay" download="ct-monitor-evidence.json">
+            Xuất chứng cứ JSON
+          </a>
+        </div>
+        <div id="monitorCards" class="cards">
+        </div>
+        <div class="panel">
+          <h3>
+            Vị trí đã đọc và lần đọc tiếp theo
+          </h3>
+          <p class="muted">
+            Vị trí tiếp theo được lưu cùng bản ghi và cảnh báo trong một giao dịch. Dừng/mở lại dùng đúng cơ sở dữ liệu này; lần đầu mới khởi tạo ở đuôi log.
+          </p>
+          <div id="monitorCursors">
+          </div>
+          <details>
+            <summary>
+              Chi tiết lần chạy và các lô đã ghi
+            </summary>
+            <pre id="monitorRuntime">
+            </pre>
+          </details>
+        </div>
+        <div class="panel">
+          <div class="section-title">
+            <h3>
+              Những tên cần xem xét
+            </h3>
+            <label>
+              Trạng thái
+              <select id="monitorFilter">
+                <option value="all">
+                  Tất cả
+                </option>
+                <option value="new">
+                  Mới
+                </option>
+                <option value="reviewed">
+                  Đã xem
+                </option>
+                <option value="uncertain">
+                  Chưa đủ căn cứ
+                </option>
+              </select>
+            </label>
+          </div>
+          <div id="monitorAlerts">
+          </div>
+          <div class="monitor-pagination">
+            <button id="monitorPrev" class="secondary">
+              Trang trước
+            </button>
+            <span id="monitorPage">
+            </span>
+            <button id="monitorNext" class="secondary">
+              Trang sau
+            </button>
+          </div>
+        </div>
+        <article id="monitorDetail" class="panel">
+          <p>
+            Chọn “Xem hồ sơ” để đọc điểm thành phần, nguồn API, chỉ số leaf, mốc thời gian và phạm vi proof.
+          </p>
+        </article>
+        <div class="note">
+          “Đã xem” và ghi chú ở đây chỉ phục vụ theo dõi công việc. Chúng được lưu riêng với phiếu đánh giá nghiên cứu; chương trình không chuyển trạng thái hàng đợi thành ground truth.
+        </div>
+      </section>
+    </main>
+    <footer>
+      DT037 · Dữ liệu CT/PhishTank có nguồn · Chưa có nhãn không được tính thành nhãn âm · Dừng máy chủ bằng Ctrl+C
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "run_id": "20261209T162133_721002Z",
+  "input_observations": 5241,
+  "valid_observations": 5241,
+  "excluded_observations": 0,
+  "unique_candidate_hosts": 4205,
+  "unique_dns_identities": 4279,
+  "unique_registered_domains": 352,
+  "wildcard_observations": 397,
+  "unique_idn_candidates": 1,
+  "psl_sha256": "722081d75d499e0dda094d86342f7456bef8fac92585ce8c69d34d3ef39ca3fc",
+  "include_psl_private_domains": true,
+  "input_sha256": "e936147931aa15cb871a1826cb257bdf11176594bee2ec17f9a0da83346ad799"
+}

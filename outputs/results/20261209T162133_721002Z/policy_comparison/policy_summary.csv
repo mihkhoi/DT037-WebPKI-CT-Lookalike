@@ -1,0 +1,7 @@
+﻿dataset,policy,candidate_hosts,catalog_domain_matches,eligible_hosts,score_ge_threshold_all_hosts,selected_review_hosts,brand_registered_groups,threshold,scoring_seconds
+CT,B0,4205,2,4203,2,0,0,0.8,0.05354999999690335
+CT,B1,4205,2,4203,30,28,1,0.8,0.05920609999157023
+CT,B1_S,4205,2,4203,30,28,1,0.8,0.06884089999948628
+PhishTank,B0,15668,25,15643,45,20,16,0.8,0.16457680000166874
+PhishTank,B1,15668,25,15643,138,113,97,0.8,0.22282419999828562
+PhishTank,B1_S,15668,25,15643,144,119,104,0.8,0.25773889999254607

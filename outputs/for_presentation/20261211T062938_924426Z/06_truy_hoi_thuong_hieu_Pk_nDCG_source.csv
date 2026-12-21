@@ -1,0 +1,16 @@
+﻿policy,k,queries_total,queries_with_references,pool_hosts,macro_target_precision_at_k,macro_target_recall_at_k,macro_target_ndcg_at_k,scope
+B0,10,10,8,466,0.35000000000000003,0.13795898118187924,0.4235118443784727,source_target_retrieval_not_CT_field_precision
+B0,25,10,8,466,0.24000000000000002,0.18434076397615418,0.3378470191982121,source_target_retrieval_not_CT_field_precision
+B0,50,10,8,466,0.1925,0.2463698353142637,0.3339113979898833,source_target_retrieval_not_CT_field_precision
+B1,10,10,8,466,0.3625,0.09277087330783991,0.4427627475986247,source_target_retrieval_not_CT_field_precision
+B1,25,10,8,466,0.225,0.13497999966974236,0.3204058749285844,source_target_retrieval_not_CT_field_precision
+B1,50,10,8,466,0.175,0.2307015274620501,0.3165642807967689,source_target_retrieval_not_CT_field_precision
+B1_U,10,10,8,466,0.3625,0.09286575186328894,0.4538774338158239,source_target_retrieval_not_CT_field_precision
+B1_U,25,10,8,466,0.215,0.13562916873334097,0.31832830213074587,source_target_retrieval_not_CT_field_precision
+B1_U,50,10,8,466,0.165,0.22539831557326775,0.3097483518081135,source_target_retrieval_not_CT_field_precision
+B1_S,10,10,8,466,0.3875,0.10527087330783991,0.48609961967732573,source_target_retrieval_not_CT_field_precision
+B1_S,25,10,8,466,0.24,0.14822404728879,0.35161198554689915,source_target_retrieval_not_CT_field_precision
+B1_S,50,10,8,466,0.18,0.23769557508109773,0.34147628709248035,source_target_retrieval_not_CT_field_precision
+B2,10,10,8,466,0.4,0.10610979948233655,0.502194127688744,source_target_retrieval_not_CT_field_precision
+B2,25,10,8,466,0.23,0.14887321635238857,0.3480159617158357,source_target_retrieval_not_CT_field_precision
+B2,50,10,8,466,0.17,0.23239236319231538,0.3337228728967473,source_target_retrieval_not_CT_field_precision

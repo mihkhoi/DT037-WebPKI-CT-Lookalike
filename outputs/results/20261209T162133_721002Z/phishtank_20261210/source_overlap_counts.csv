@@ -1,0 +1,4 @@
+﻿group,unique_hostnames
+CT exact SAN hosts,3882
+PhishTank hosts,15668
+Exact overlap,0

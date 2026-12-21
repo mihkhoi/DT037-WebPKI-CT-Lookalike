@@ -1,0 +1,1 @@
+﻿phish_id,hostname_raw,reported_target,submission_time,verification_time,domain_ascii,domain_unicode,registered_domain,label_ascii,label_unicode,subdomain,suffix,is_wildcard,is_idn,ct_exact_san_match

@@ -1,0 +1,90 @@
+﻿operator,description,type,state,url
+Google,Google Argon2026h2,logs,readonly,https://ct.googleapis.com/logs/us1/argon2026h2/
+Google,Google Argon2027h1,logs,readonly,https://ct.googleapis.com/logs/us1/argon2027h1/
+Google,Google Xenon2026h2,logs,readonly,https://ct.googleapis.com/logs/eu1/xenon2026h2/
+Google,Google Xenon2027h1,logs,readonly,https://ct.googleapis.com/logs/eu1/xenon2027h1/
+Google,Google ParcelYard2026h2,tiled_logs,usable,https://storage.googleapis.com/parcelyard2026h2.prod.certificate.transparency.goog/
+Google,Google ParcelYard2027h1,tiled_logs,usable,https://storage.googleapis.com/parcelyard2027h1.prod.certificate.transparency.goog/
+Google,Google ParcelYard2027h2,tiled_logs,usable,https://storage.googleapis.com/parcelyard2027h2.prod.certificate.transparency.goog/
+Google,Google PlumbersArms2026h2,tiled_logs,usable,https://storage.googleapis.com/plumbersarms2026h2.prod.certificate.transparency.goog/
+Google,Google PlumbersArms2027h1,tiled_logs,usable,https://storage.googleapis.com/plumbersarms2027h1.prod.certificate.transparency.goog/
+Google,Google PlumbersArms2027h2,tiled_logs,usable,https://storage.googleapis.com/plumbersarms2027h2.prod.certificate.transparency.goog/
+Cloudflare,Cloudflare Nimbus2026,logs,usable,https://ct.cloudflare.com/logs/nimbus2026/
+Cloudflare,Cloudflare Nimbus2027,logs,usable,https://ct.cloudflare.com/logs/nimbus2027/
+DigiCert,DigiCert Wyvern2026h2,logs,usable,https://wyvern.ct.digicert.com/2026h2/
+DigiCert,DigiCert Wyvern2027h1,logs,usable,https://wyvern.ct.digicert.com/2027h1/
+DigiCert,DigiCert Wyvern2027h2,logs,usable,https://wyvern.ct.digicert.com/2027h2/
+DigiCert,DigiCert Sphinx2026h2,logs,usable,https://sphinx.ct.digicert.com/2026h2/
+DigiCert,DigiCert Sphinx2027h1,logs,usable,https://sphinx.ct.digicert.com/2027h1/
+DigiCert,DigiCert Sphinx2027h2,logs,usable,https://sphinx.ct.digicert.com/2027h2/
+Sectigo,Sectigo Mammoth2026h2,logs,readonly,https://mammoth2026h2.ct.sectigo.com/
+Sectigo,Sectigo Sabre2026h2,logs,readonly,https://sabre2026h2.ct.sectigo.com/
+Sectigo,Sectigo Elephant2026h2,logs,usable,https://elephant2026h2.ct.sectigo.com/
+Sectigo,Sectigo Elephant2027h1,logs,usable,https://elephant2027h1.ct.sectigo.com/
+Sectigo,Sectigo Elephant2027h2,logs,usable,https://elephant2027h2.ct.sectigo.com/
+Sectigo,Sectigo Tiger2026h2,logs,usable,https://tiger2026h2.ct.sectigo.com/
+Sectigo,Sectigo Tiger2027h1,logs,usable,https://tiger2027h1.ct.sectigo.com/
+Sectigo,Sectigo Tiger2027h2,logs,usable,https://tiger2027h2.ct.sectigo.com/
+Sectigo,Sectigo Monument2027h1,tiled_logs,qualified,https://monument2027h1.mon.ct.sectigo.com/
+Sectigo,Sectigo Monument2027h2,tiled_logs,qualified,https://monument2027h2.mon.ct.sectigo.com/
+Sectigo,Sectigo Monument2028h1,tiled_logs,qualified,https://monument2028h1.mon.ct.sectigo.com/
+Sectigo,Sectigo Monument2028h2,tiled_logs,qualified,https://monument2028h2.mon.ct.sectigo.com/
+Sectigo,Sectigo Statue2027h1,tiled_logs,qualified,https://statue2027h1.mon.ct.sectigo.com/
+Sectigo,Sectigo Statue2027h2,tiled_logs,qualified,https://statue2027h2.mon.ct.sectigo.com/
+Sectigo,Sectigo Statue2028h1,tiled_logs,qualified,https://statue2028h1.mon.ct.sectigo.com/
+Sectigo,Sectigo Statue2028h2,tiled_logs,qualified,https://statue2028h2.mon.ct.sectigo.com/
+Let's Encrypt,Let's Encrypt Oak2026h2,logs,retired,https://oak.ct.letsencrypt.org/2026h2/
+Let's Encrypt,Let's Encrypt Sycamore2026h2,tiled_logs,usable,https://mon.sycamore.ct.letsencrypt.org/2026h2/
+Let's Encrypt,Let's Encrypt Sycamore2027h1,tiled_logs,usable,https://mon.sycamore.ct.letsencrypt.org/2027h1/
+Let's Encrypt,Let's Encrypt Sycamore2027h2,tiled_logs,usable,https://mon.sycamore.ct.letsencrypt.org/2027h2/
+Let's Encrypt,Let's Encrypt Willow2026h2,tiled_logs,usable,https://mon.willow.ct.letsencrypt.org/2026h2/
+Let's Encrypt,Let's Encrypt Willow2027h1,tiled_logs,usable,https://mon.willow.ct.letsencrypt.org/2027h1/
+Let's Encrypt,Let's Encrypt Willow2027h2,tiled_logs,usable,https://mon.willow.ct.letsencrypt.org/2027h2/
+Let's Encrypt,Let's Encrypt Sycamore2028h1,tiled_logs,qualified,https://mon.sycamore.ct.letsencrypt.org/2028h1/
+Let's Encrypt,Let's Encrypt Sycamore2028h2,tiled_logs,qualified,https://mon.sycamore.ct.letsencrypt.org/2028h2/
+Let's Encrypt,Let's Encrypt Willow2028h1,tiled_logs,qualified,https://mon.willow.ct.letsencrypt.org/2028h1/
+Let's Encrypt,Let's Encrypt Willow2028h2,tiled_logs,qualified,https://mon.willow.ct.letsencrypt.org/2028h2/
+TrustAsia,TrustAsia log2026a,logs,usable,https://ct2026-a.trustasia.com/log2026a/
+TrustAsia,TrustAsia log2026b,logs,usable,https://ct2026-b.trustasia.com/log2026b/
+TrustAsia,TrustAsia HETU2027,logs,usable,https://hetu2027.trustasia.com/hetu2027/
+TrustAsia,TrustAsia Luoshu2027,tiled_logs,usable,https://luoshu2027.trustasia.com/luoshu2027/
+TrustAsia,TrustAsia Luoshu2028h1,tiled_logs,qualified,https://tile-luoshu2028h1.trustasia.com/luoshu2028h1/
+TrustAsia,TrustAsia Luoshu2028h2,tiled_logs,qualified,https://tile-luoshu2028h2.trustasia.com/luoshu2028h2/
+TrustAsia,TrustAsia Taiji2028h1,tiled_logs,qualified,https://tile-taiji2028h1.trustasia.com/taiji2028h1/
+TrustAsia,TrustAsia Taiji2028h2,tiled_logs,qualified,https://tile-taiji2028h2.trustasia.com/taiji2028h2/
+Geomys,Bogus placeholder log to unbreak misbehaving CT libraries,logs,retired,https://ct.example.com/bogus/
+Geomys,Geomys Tuscolo2026h2,tiled_logs,usable,https://tuscolo2026h2.skylight.geomys.org/
+Geomys,Geomys Tuscolo2027h1,tiled_logs,usable,https://tuscolo2027h1.skylight.geomys.org/
+Geomys,Geomys Tuscolo2027h2,tiled_logs,usable,https://tuscolo2027h2.skylight.geomys.org/
+Geomys,Geomys Tuscolo2028h1,tiled_logs,usable,https://tuscolo2028h1.skylight.geomys.org/
+Geomys,Geomys Tuscolo2028h2,tiled_logs,usable,https://tuscolo2028h2.skylight.geomys.org/
+Geomys,Geomys Trastevere2026h2,tiled_logs,usable,https://trastevere2026h2.skylight.geomys.org/
+Geomys,Geomys Trastevere2027h1,tiled_logs,usable,https://trastevere2027h1.skylight.geomys.org/
+Geomys,Geomys Trastevere2027h2,tiled_logs,usable,https://trastevere2027h2.skylight.geomys.org/
+Geomys,Geomys Trastevere2028h1,tiled_logs,usable,https://trastevere2028h1.skylight.geomys.org/
+Geomys,Geomys Trastevere2028h2,tiled_logs,usable,https://trastevere2028h2.skylight.geomys.org/
+IPng Networks,Bogus RFC6962 log to avoid breaking misbehaving CT libraries,logs,retired,https://ct.example.com/bogus/ipng/
+IPng Networks,IPng Networks Halloumi2026h2a,tiled_logs,usable,https://halloumi2026h2a.mon.ct.ipng.ch/
+IPng Networks,IPng Networks Halloumi2027h1,tiled_logs,usable,https://halloumi2027h1.mon.ct.ipng.ch/
+IPng Networks,IPng Networks Halloumi2027h2,tiled_logs,usable,https://halloumi2027h2.mon.ct.ipng.ch/
+IPng Networks,IPng Networks Gouda2026h2,tiled_logs,usable,https://gouda2026h2.mon.ct.ipng.ch/
+IPng Networks,IPng Networks Gouda2027h1,tiled_logs,usable,https://gouda2027h1.mon.ct.ipng.ch/
+IPng Networks,IPng Networks Gouda2027h2,tiled_logs,usable,https://gouda2027h2.mon.ct.ipng.ch/
+IPng Networks,IPng Networks Gouda2028h1,tiled_logs,usable,https://gouda2028h1.mon.ct.ipng.ch/
+IPng Networks,IPng Networks Gouda2028h2,tiled_logs,usable,https://gouda2028h2.mon.ct.ipng.ch/
+IPng Networks,IPng Networks Halloumi2028h1,tiled_logs,usable,https://halloumi2028h1.mon.ct.ipng.ch/
+IPng Networks,IPng Networks Halloumi2028h2,tiled_logs,usable,https://halloumi2028h2.mon.ct.ipng.ch/
+Microsec,Microsec Eszigno2026h2,tiled_logs,usable,https://eszigno2026h2.mon.ct.e-szigno.hu/
+Microsec,Microsec Eszigno2027h1,tiled_logs,usable,https://eszigno2027h1.mon.ct.e-szigno.hu/
+Microsec,Microsec Eszigno2027h2,tiled_logs,usable,https://eszigno2027h2.mon.ct.e-szigno.hu/
+Microsec,Microsec Eszigno2028h1,tiled_logs,usable,https://eszigno2028h1.mon.ct.e-szigno.hu/
+Microsec,Microsec Eszigno2028h2,tiled_logs,usable,https://eszigno2028h2.mon.ct.e-szigno.hu/
+GoDaddy,GoDaddy Aquamarine2026h2,tiled_logs,qualified,https://ct-log-api.godaddy.com/aquamarine2026h2/
+GoDaddy,GoDaddy Aquamarine2027h1,tiled_logs,qualified,https://ct-log-api.godaddy.com/aquamarine2027h1/
+GoDaddy,GoDaddy Aquamarine2027h2,tiled_logs,qualified,https://ct-log-api.godaddy.com/aquamarine2027h2/
+GoDaddy,GoDaddy Aquamarine2028h1,tiled_logs,qualified,https://ct-log-api.godaddy.com/aquamarine2028h1/
+GoDaddy,GoDaddy Aquamarine2028h2,tiled_logs,qualified,https://ct-log-api.godaddy.com/aquamarine2028h2/
+HARICA,HARICA Selene2027h1,tiled_logs,qualified,https://selene.mon.ct.harica.eu/selene2027h1/
+HARICA,HARICA Selene2027h2,tiled_logs,qualified,https://selene.mon.ct.harica.eu/selene2027h2/
+HARICA,HARICA Selene2028h1,tiled_logs,qualified,https://selene.mon.ct.harica.eu/selene2028h1/
+HARICA,HARICA Selene2028h2,tiled_logs,qualified,https://selene.mon.ct.harica.eu/selene2028h2/

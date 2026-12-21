@@ -1,0 +1,10 @@
+{
+  "source": "PhishTank",
+  "source_url": "https://data.phishtank.com/data/online-valid.csv.gz",
+  "documentation_url": "https://www.phishtank.org/developer_info.php",
+  "retrieved_at_utc": "2026-12-10T01:09:38.155395+00:00",
+  "etag": "\"92c2805c4ef4381988f81bc95b0f77f1\"",
+  "last_modified": "Thu, 10 Dec 2026 00:21:32 GMT",
+  "sha256": "82c6913a783537d46e40168c815abf37186b21810c76e42a7de530fba890393f",
+  "label_scope": "URL reported and verified by PhishTank"
+}

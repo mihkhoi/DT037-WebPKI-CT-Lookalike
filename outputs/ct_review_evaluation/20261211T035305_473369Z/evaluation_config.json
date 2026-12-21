@@ -1,0 +1,13 @@
+{
+  "packet": "D:\\Code\\an toan va bao mat he thong thong tin\\dt037-tu-lam\\outputs\\results\\20261209T162133_721002Z\\reference_evaluation\\20261211T035152_923308Z\\review_packet",
+  "packet_fingerprint": "585a791dde6619d5007d59ac00dc55e24e8d3674ca568fe803bc40624b2ff652",
+  "review_store": "D:\\Code\\an toan va bao mat he thong thong tin\\dt037-tu-lam\\outputs\\reviews\\state.json",
+  "ks": [
+    10,
+    25,
+    50
+  ],
+  "seed": 20261211,
+  "missing_label_policy": "unknown; no zero imputation; strict identical-category consensus",
+  "script_sha256": "96deaa9f1e14dedd3862532e58c546897c5dcaa6765735957fd1aaffc9aef8c6"
+}

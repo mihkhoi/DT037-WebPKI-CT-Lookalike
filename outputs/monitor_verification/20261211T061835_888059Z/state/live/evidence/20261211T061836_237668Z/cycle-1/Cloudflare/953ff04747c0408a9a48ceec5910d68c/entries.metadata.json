@@ -1,0 +1,16 @@
+{
+  "status": 200,
+  "source_url": "https://ct.cloudflare.com/logs/nimbus2026/ct/v1/get-entries?start=6884489605&end=6884489668",
+  "requested_at_utc": "2026-12-11T06:18:36.905456+00:00",
+  "retrieved_at_utc": "2026-12-11T06:18:37.520394+00:00",
+  "sha256": "38e1429b1c79b34bb1781136c6ee189591ed44f3cbd1d339590f50de2e2994bb",
+  "bytes": 398121,
+  "request_seconds_including_retries": 0.6149298000000272,
+  "attempts": 1,
+  "headers": {
+    "ETag": null,
+    "Last-Modified": null,
+    "Content-Type": "application/json"
+  },
+  "source_file": "outputs/monitor_verification/20261211T061835_888059Z/state/live/evidence/20261211T061836_237668Z/cycle-1/Cloudflare/953ff04747c0408a9a48ceec5910d68c/entries.json"
+}

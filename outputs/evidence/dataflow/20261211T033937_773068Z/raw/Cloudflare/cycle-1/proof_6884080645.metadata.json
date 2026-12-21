@@ -1,0 +1,12 @@
+{
+  "source_url": "https://ct.cloudflare.com/logs/nimbus2026/ct/v1/get-entry-and-proof?leaf_index=6884080645&tree_size=6884080709",
+  "requested_at_utc": "2026-12-11T03:39:50.260528+00:00",
+  "retrieved_at_utc": "2026-12-11T03:39:50.977657+00:00",
+  "status": 200,
+  "content_type": "application/json",
+  "etag": null,
+  "attempts": 1,
+  "sha256": "7dc4fa34c804481e2ad4a05f7d34d018ce3569c5adf17c192cc3f546592e47ec",
+  "bytes": 7132,
+  "request_seconds_including_retries": 0.7171267999992779
+}

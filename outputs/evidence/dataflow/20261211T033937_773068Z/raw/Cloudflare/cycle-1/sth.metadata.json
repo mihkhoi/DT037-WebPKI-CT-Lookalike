@@ -1,0 +1,12 @@
+{
+  "source_url": "https://ct.cloudflare.com/logs/nimbus2026/ct/v1/get-sth",
+  "requested_at_utc": "2026-12-11T03:39:49.333078+00:00",
+  "retrieved_at_utc": "2026-12-11T03:39:49.656520+00:00",
+  "status": 200,
+  "content_type": "application/json",
+  "etag": null,
+  "attempts": 1,
+  "sha256": "e9e0b0a6bccab142de0b567a151e23ff9823f27deec463382c9d43f5831e6849",
+  "bytes": 241,
+  "request_seconds_including_retries": 0.3234412000001612
+}

@@ -1,0 +1,44 @@
+{
+  "started_at_utc": "2026-12-11T03:39:38.282341+00:00",
+  "cycles": 3,
+  "budget_per_log_per_cycle": 64,
+  "interval_seconds_between_cycles": 2.0,
+  "initial_tail_per_log": 64,
+  "log_list_version": "100.0",
+  "threshold": 0.8,
+  "policies": [
+    "B0",
+    "B1",
+    "B1_U",
+    "B1_S",
+    "B2"
+  ],
+  "psl_sha256": "722081d75d499e0dda094d86342f7456bef8fac92585ce8c69d34d3ef39ca3fc",
+  "unicode": {
+    "source_url": "https://www.unicode.org/Public/security/latest/confusables.txt",
+    "retrieved_at_utc": "2026-12-10T01:31:36.158158+00:00",
+    "table_version": "18.0.0",
+    "sha256": "6ed3ee967c9dfdf6677d563c9985182fbc50a2efb7d6059cd57b2e2ce18f5b92",
+    "terms_url": "https://www.unicode.org/terms_of_use.html",
+    "mapping_count": 6712,
+    "python_unicode_version": "16.0.0",
+    "idna_version": "3.20",
+    "comparison": "NFD(casefold) -> single-pass mapping -> NFD"
+  },
+  "local_input_sha256": {
+    "data/brands.csv": "184272d6e3d2441c75543867131db101b525fd0e8271226d3ce7e947cb09574f",
+    "data/raw/public_suffix_list.dat": "722081d75d499e0dda094d86342f7456bef8fac92585ce8c69d34d3ef39ca3fc",
+    "data/raw/unicode/confusables.txt": "6ed3ee967c9dfdf6677d563c9985182fbc50a2efb7d6059cd57b2e2ce18f5b92",
+    "domain_utils.py": "9fb65b666d3ef88a6fe5f63b79f6bf83187fa044cc01766e33b26d83c7ef2808",
+    "scoring_utils.py": "5c4229e139c572b9aa51aa889008af4eb3a755212fc988542459b55753a15b2d",
+    "scoring_unicode_utils.py": "51172a32a51d7439b2a4ff0e1fd93624e36dccda7974304ac2627d2e5283ba61",
+    "ct_evidence_utils.py": "6c94a98c9083e57582826aaa772ffbc5fe421db36b963471eb1720f329c4946b"
+  },
+  "script_sha256": "0309723d9ae1eff6f105d9fd39eb3a970e33a0584721b1bda91f9023e29a0b27",
+  "selection": "one proof per API batch, first DNS-bearing entry by index; trace prefers usable log; no score-based case selection",
+  "scope": "bounded polling, current API responses; readonly log leaves are historical; not a continuous or representative monitor",
+  "verification_scope": "STH signature against key from HTTPS log list; inclusion only for one representative leaf per batch; no log-list-signature, consistency/gossip or TLS-chain verification",
+  "timing_scope": "receive_to_score_seconds excludes proof requests and polling wait; evidence_ready_seconds includes representative proof; neither proves lead time before attack",
+  "candidate_sites_contacted": false,
+  "benchmark_snapshots_modified": false
+}

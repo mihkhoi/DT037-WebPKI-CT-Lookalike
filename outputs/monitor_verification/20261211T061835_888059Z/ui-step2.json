@@ -1,0 +1,13 @@
+{
+  "errors": [],
+  "outside": [],
+  "server_restart_preserved_cursor": true,
+  "server_restart_preserved_operational_state": true,
+  "completed_entries": 320,
+  "completed_hosts": 990,
+  "completed_alerts": 6,
+  "repeat_new_entries": 0,
+  "repeat_new_alerts": 0,
+  "duplicate_batches": 7,
+  "research_labels_created": 0
+}

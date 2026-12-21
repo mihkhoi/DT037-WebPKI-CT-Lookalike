@@ -1,0 +1,18 @@
+{
+  "tests_passed": true,
+  "runs_completed": 3,
+  "independent_processes": true,
+  "stability": {
+    "CT": {
+      "identical_score_files": true,
+      "sha256": "669480bff453a7c22a435a26655ad841b5c879462fa671d1f1a2b69b44756450"
+    },
+    "PhishTank": {
+      "identical_score_files": true,
+      "sha256": "ebdf5a60777453f57f24331b260709484cfe832052de298960b6608b2fd309b5"
+    }
+  },
+  "legacy_regression_passed_all_runs": true,
+  "synthetic_rows_added": false,
+  "field_accuracy_computed": false
+}

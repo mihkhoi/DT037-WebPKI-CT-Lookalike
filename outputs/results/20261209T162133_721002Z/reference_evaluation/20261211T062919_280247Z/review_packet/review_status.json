@@ -1,0 +1,23 @@
+{
+  "cases": 94,
+  "case_host_rows": 528,
+  "source_observation_rows": 672,
+  "labels_filled": 0,
+  "reviewer_ids_filled": 0,
+  "independent_human_review_complete": false,
+  "precision_at_k": null,
+  "ndcg_with_human_labels": null,
+  "per_policy_selected_groups": {
+    "B0": 50,
+    "B1": 50,
+    "B1_U": 50,
+    "B1_S": 50,
+    "B2": 50
+  },
+  "limitations": [
+    "A top-ranked union sample is not representative of all CT or the Internet.",
+    "Representative hosts are navigation aids; negative group judgments require full-roster review or uncertain.",
+    "AI simulations are not two independent human reviewers.",
+    "No labels, phishing verdicts or false-positive claims have been generated."
+  ]
+}

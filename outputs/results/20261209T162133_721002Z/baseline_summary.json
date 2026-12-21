@@ -1,0 +1,19 @@
+{
+  "run_id": "20261209T162133_721002Z",
+  "executed_at_utc": "2026-12-10T01:00:12.081933+00:00",
+  "policy": "B0_ASCII_Levenshtein",
+  "threshold": 0.8,
+  "threshold_status": "illustrative_not_optimized",
+  "brand_count": 10,
+  "candidate_hosts": 4205,
+  "catalog_domain_matches": 2,
+  "eligible_for_review": 4203,
+  "selected_at_threshold": 0,
+  "scoring_seconds": 0.04178880000836216,
+  "rapidfuzz_version": "3.14.6",
+  "candidates_sha256": "100eb00f5bfd4358cb5002fcf02166c3d1e4cb06d38e3f3d1eedec1edb187062",
+  "brands_sha256": "184272d6e3d2441c75543867131db101b525fd0e8271226d3ce7e947cb09574f",
+  "psl_sha256": "722081d75d499e0dda094d86342f7456bef8fac92585ce8c69d34d3ef39ca3fc",
+  "script_sha256": "0e56a83112a3cfb5b2bf94b0b5a177049c5ca913968a4cf2d432fab05c34fb37",
+  "ranking_sha256": "cb73d761f5ebcd38e0d1e8cd711c4246a63b42a6f99961492e9b727bcece6d11"
+}

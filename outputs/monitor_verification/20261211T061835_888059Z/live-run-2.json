@@ -1,0 +1,140 @@
+{
+  "mode": "live",
+  "database": "D:\\Code\\an toan va bao mat he thong thong tin\\dt037-tu-lam\\outputs\\monitor_verification\\20261211T061835_888059Z\\state\\live\\monitor.sqlite3",
+  "logs": [
+    {
+      "log_id": "yzj3FYl8hKFEX1vB3fvJbvKaWc1HCmkFhbDLFMMUWOc=",
+      "operator": "Cloudflare",
+      "definition": {
+        "description": "Cloudflare Nimbus2026",
+        "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE2FxhT6xq0iCATopC9gStS9SxHHmOKTLeaVNZ661488Aq8tARXQV+6+jB0983v5FkRm4OJxPqu29GJ1iG70Ahow==",
+        "log_id": "yzj3FYl8hKFEX1vB3fvJbvKaWc1HCmkFhbDLFMMUWOc=",
+        "mmd": 86400,
+        "name": "cloudflare_nimbus2026",
+        "operator": "Cloudflare",
+        "state": {
+          "usable": {
+            "timestamp": "2024-11-08T18:00:00Z"
+          }
+        },
+        "state_name": "usable",
+        "temporal_interval": {
+          "end_exclusive": "2027-01-01T00:00:00Z",
+          "start_inclusive": "2026-01-01T00:00:00Z"
+        },
+        "url": "https://ct.cloudflare.com/logs/nimbus2026/"
+      },
+      "first_index": 6884489605,
+      "next_index": 6884489669,
+      "head": {
+        "sha256_root_hash": "Dja2iwxa7QNqoJte1lRPtgmZft3+ZJnNX5cyvFA6K3s=",
+        "timestamp": 1796967707338,
+        "tree_head_signature": "BAMASDBGAiEAufuJi/5ZKNcncPhghB8jm2BIFBQl97XMIjl/KUuGf1UCIQDLRjSUzu19STC527jHwAMfNF/aBkCM+TM7w1XW/v+rMg==",
+        "tree_size": 6884489669
+      },
+      "last_poll_at": "2026-12-11T06:18:44.755015+00:00",
+      "last_error": "",
+      "backlog": 0
+    },
+    {
+      "log_id": "wjF+V0UZo0XufzjespBB68fCIVoiv3/Vta12mtkOUs0=",
+      "operator": "DigiCert",
+      "definition": {
+        "description": "DigiCert Wyvern2026h2",
+        "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEenPbSvLeT+zhFBu+pqk8IbhFEs16iCaRIFb1STLDdWzL6XwTdTWcbOzxMTzB3puME5K3rT0PoZyPSM50JxgjmQ==",
+        "log_id": "wjF+V0UZo0XufzjespBB68fCIVoiv3/Vta12mtkOUs0=",
+        "mmd": 86400,
+        "name": "digicert_wyvern2026h2",
+        "operator": "DigiCert",
+        "state": {
+          "usable": {
+            "timestamp": "2024-11-08T00:00:00Z"
+          }
+        },
+        "state_name": "usable",
+        "temporal_interval": {
+          "end_exclusive": "2027-01-01T00:00:00Z",
+          "start_inclusive": "2026-07-01T00:00:00Z"
+        },
+        "url": "https://wyvern.ct.digicert.com/2026h2/"
+      },
+      "first_index": 2275279110,
+      "next_index": 2275279238,
+      "head": {
+        "sha256_root_hash": "aKton3vx4t4eXDk4Ysdlxk6k6ohRKTrt/DdjG+BxTPI=",
+        "timestamp": 1796969923228,
+        "tree_head_signature": "BAMARzBFAiEAy/Xs6xUnz4EBpY00tVeQzDwuiM1b/M+NWFgjGMYftYsCIAjOh1XQdbMfhN6ed9OAcSgMWbMzrAS/fjhAKaqmdVJV",
+        "tree_size": 2275279262
+      },
+      "last_poll_at": "2026-12-11T06:18:50.512057+00:00",
+      "last_error": "",
+      "backlog": 24
+    }
+  ],
+  "entries": 192,
+  "observations": 326,
+  "unique_hosts": 315,
+  "alerts": 0,
+  "states": {},
+  "parse_errors": 0,
+  "batches": [
+    {
+      "id": 3,
+      "log_id": "wjF+V0UZo0XufzjespBB68fCIVoiv3/Vta12mtkOUs0=",
+      "start_index": 2275279174,
+      "next_index": 2275279238,
+      "entries": 64,
+      "observations": 163,
+      "new_alerts": 0,
+      "committed_at": "2026-12-11T06:18:50.512057+00:00",
+      "provenance": "{\"attempts\":1,\"bytes\":435302,\"consistency_file\":\"outputs/monitor_verification/20261211T061835_888059Z/state/live/evidence/20261211T061844_090492Z/cycle-1/DigiCert/e550c238eb2b475dab81783d9ee72227/consistency.json\",\"consistency_status\":\"verified\",\"entry_count\":64,\"evidence_ready_at_utc\":\"2026-12-11T06:18:50.511239+00:00\",\"headers\":{\"Content-Type\":\"application/json\",\"ETag\":null,\"Last-Modified\":null},\"mode\":\"live\",\"original_retrieved_at_utc\":\"2026-12-11T06:18:49.748137+00:00\",\"previous_head\":{\"sha256_root_hash\":\"x/O/sWU7VwymeTRG1ranCDAbiXhs2n9HHZCge8LrvtI=\",\"timestamp\":1796969916894,\"tree_head_signature\":\"BAMARzBFAiArsGCD5sAAkdXR9/DXUR6PimBRFVjAr9jgjeRJXHs0iwIhAMr2F3k8t1nCVM8D39PLAM4RNk5Yl1b2tAJsPpWONNpT\",\"tree_size\":2275279174},\"proof_files\":{\"2275279174\":\"outputs/monitor_verification/20261211T061835_888059Z/state/live/evidence/20261211T061844_090492Z/cycle-1/DigiCert/e550c238eb2b475dab81783d9ee72227/proof-2275279174.json\"},\"proved_indices\":[2275279174],\"receive_to_evidence_ready_seconds\":0.7631106000008003,\"received_at_utc\":\"2026-12-11T06:18:49.748137+00:00\",\"request_seconds_including_retries\":3.670474199999262,\"requested_at_utc\":\"2026-12-11T06:18:46.077654+00:00\",\"retrieved_at_utc\":\"2026-12-11T06:18:49.748137+00:00\",\"sha256\":\"90690dff9bed53734f2837fb329ae612813934a8c2adef5ff81350f53db2e77e\",\"source_file\":\"outputs/monitor_verification/20261211T061835_888059Z/state/live/evidence/20261211T061844_090492Z/cycle-1/DigiCert/e550c238eb2b475dab81783d9ee72227/entries.json\",\"source_url\":\"https://wyvern.ct.digicert.com/2026h2/ct/v1/get-entries?start=2275279174&end=2275279237\",\"start_index\":2275279174,\"status\":200,\"sth_file\":\"outputs/monitor_verification/20261211T061835_888059Z/state/live/evidence/20261211T061844_090492Z/cycle-1/DigiCert/e550c238eb2b475dab81783d9ee72227/sth.json\",\"sth_signature_verified\":true}"
+    },
+    {
+      "id": 2,
+      "log_id": "wjF+V0UZo0XufzjespBB68fCIVoiv3/Vta12mtkOUs0=",
+      "start_index": 2275279110,
+      "next_index": 2275279174,
+      "entries": 64,
+      "observations": 71,
+      "new_alerts": 0,
+      "committed_at": "2026-12-11T06:18:43.514406+00:00",
+      "provenance": "{\"attempts\":1,\"bytes\":422230,\"consistency_file\":null,\"consistency_status\":\"initial_signed_head\",\"entry_count\":64,\"evidence_ready_at_utc\":\"2026-12-11T06:18:43.513828+00:00\",\"headers\":{\"Content-Type\":\"application/json\",\"ETag\":null,\"Last-Modified\":null},\"mode\":\"live\",\"original_retrieved_at_utc\":\"2026-12-11T06:18:42.813229+00:00\",\"previous_head\":null,\"proof_files\":{\"2275279110\":\"outputs/monitor_verification/20261211T061835_888059Z/state/live/evidence/20261211T061836_237668Z/cycle-1/DigiCert/5a236d00fe594448918a6c0b863002d9/proof-2275279110.json\"},\"proved_indices\":[2275279110],\"receive_to_evidence_ready_seconds\":0.700609199999235,\"received_at_utc\":\"2026-12-11T06:18:42.813229+00:00\",\"request_seconds_including_retries\":3.9089606000006825,\"requested_at_utc\":\"2026-12-11T06:18:38.904258+00:00\",\"retrieved_at_utc\":\"2026-12-11T06:18:42.813229+00:00\",\"sha256\":\"39acf74bc55ced63af54c60af3efcf29ada461b592797a28cc3e864c68ef62f1\",\"source_file\":\"outputs/monitor_verification/20261211T061835_888059Z/state/live/evidence/20261211T061836_237668Z/cycle-1/DigiCert/5a236d00fe594448918a6c0b863002d9/entries.json\",\"source_url\":\"https://wyvern.ct.digicert.com/2026h2/ct/v1/get-entries?start=2275279110&end=2275279173\",\"start_index\":2275279110,\"status\":200,\"sth_file\":\"outputs/monitor_verification/20261211T061835_888059Z/state/live/evidence/20261211T061836_237668Z/cycle-1/DigiCert/5a236d00fe594448918a6c0b863002d9/sth.json\",\"sth_signature_verified\":true}"
+    },
+    {
+      "id": 1,
+      "log_id": "yzj3FYl8hKFEX1vB3fvJbvKaWc1HCmkFhbDLFMMUWOc=",
+      "start_index": 6884489605,
+      "next_index": 6884489669,
+      "entries": 64,
+      "observations": 92,
+      "new_alerts": 0,
+      "committed_at": "2026-12-11T06:18:38.126793+00:00",
+      "provenance": "{\"attempts\":1,\"bytes\":398121,\"consistency_file\":null,\"consistency_status\":\"initial_signed_head\",\"entry_count\":64,\"evidence_ready_at_utc\":\"2026-12-11T06:18:38.125847+00:00\",\"headers\":{\"Content-Type\":\"application/json\",\"ETag\":null,\"Last-Modified\":null},\"mode\":\"live\",\"original_retrieved_at_utc\":\"2026-12-11T06:18:37.520394+00:00\",\"previous_head\":null,\"proof_files\":{\"6884489605\":\"outputs/monitor_verification/20261211T061835_888059Z/state/live/evidence/20261211T061836_237668Z/cycle-1/Cloudflare/953ff04747c0408a9a48ceec5910d68c/proof-6884489605.json\"},\"proved_indices\":[6884489605],\"receive_to_evidence_ready_seconds\":0.6054624999997031,\"received_at_utc\":\"2026-12-11T06:18:37.520394+00:00\",\"request_seconds_including_retries\":0.6149298000000272,\"requested_at_utc\":\"2026-12-11T06:18:36.905456+00:00\",\"retrieved_at_utc\":\"2026-12-11T06:18:37.520394+00:00\",\"sha256\":\"38e1429b1c79b34bb1781136c6ee189591ed44f3cbd1d339590f50de2e2994bb\",\"source_file\":\"outputs/monitor_verification/20261211T061835_888059Z/state/live/evidence/20261211T061836_237668Z/cycle-1/Cloudflare/953ff04747c0408a9a48ceec5910d68c/entries.json\",\"source_url\":\"https://ct.cloudflare.com/logs/nimbus2026/ct/v1/get-entries?start=6884489605&end=6884489668\",\"start_index\":6884489605,\"status\":200,\"sth_file\":\"outputs/monitor_verification/20261211T061835_888059Z/state/live/evidence/20261211T061836_237668Z/cycle-1/Cloudflare/953ff04747c0408a9a48ceec5910d68c/sth.json\",\"sth_signature_verified\":true}"
+    }
+  ],
+  "worker": {
+    "running": false,
+    "phase": "paused",
+    "mode": "live",
+    "started_at_utc": "2026-12-11T06:18:44.089729+00:00",
+    "entries_this_run": 64,
+    "new_alerts_this_run": 0,
+    "duplicate_batches_this_run": 0,
+    "errors_this_run": 0,
+    "last_operator": "DigiCert",
+    "last_result": {
+      "entries": 64,
+      "observations": 163,
+      "new_alerts": 0,
+      "duplicate_batch": false
+    },
+    "skipped_logs": [
+      "Google:readonly"
+    ],
+    "finished_at_utc": "2026-12-11T06:18:50.532841+00:00"
+  },
+  "policy": "B2",
+  "threshold": 0.8,
+  "replay_capture": "outputs/evidence/dataflow/20261211T033937_773068Z",
+  "triage_is_not_research_ground_truth": true
+}

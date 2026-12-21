@@ -1,0 +1,8 @@
+{
+  "source_url": "https://www.gstatic.com/ct/log_list/v3/log_list.json",
+  "retrieved_at_utc": "2026-12-09T16:15:05.595483+00:00",
+  "version": "99.6",
+  "log_list_timestamp": "2026-12-09T13:40:12Z",
+  "sha256": "946ad696a5d62effd5794ac7a3c8ef2f57644ca1412ba9a9128735c35403f4c7",
+  "usage_policy_url": "https://googlechrome.github.io/CertificateTransparency/log_lists.html"
+}

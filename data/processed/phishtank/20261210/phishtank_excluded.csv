@@ -1,0 +1,84 @@
+﻿phish_id,hostname_raw,exclusion_reason
+9572035,cloud_speicher.storage.googleapis.com,Codepoint U+005F not allowed at position 6 in 'cloud_speicher.storage.googleapis.com'
+9567469,209.141.57.175,ip_address_not_domain
+9563950,63.250.44.196,ip_address_not_domain
+9559449,0000:0000:0000:0000:0000:ffff:d93c:eda6,Codepoint U+003A not allowed at position 5 in '0000:0000:0000:0000:0000:ffff:d93c:eda6'
+9559448,217.60.237.166,ip_address_not_domain
+9559430,0000:0000:0000:0000:0000:ffff:d93c:eda6,Codepoint U+003A not allowed at position 5 in '0000:0000:0000:0000:0000:ffff:d93c:eda6'
+9557815,portal_ntpjrqeabybabowqtwkyunjdphbks.zm0038.co,Codepoint U+005F not allowed at position 7 in 'portal_ntpjrqeabybabowqtwkyunjdphbks.zm0038.co'
+9556812,148.135.106.233,ip_address_not_domain
+9547760,153.122.138.236,ip_address_not_domain
+9544288,en-live-ledger-docs_support.typedream.app,Codepoint U+005F not allowed at position 20 in 'en-live-ledger-docs_support.typedream.app'
+9466257,34.27.98.117,ip_address_not_domain
+9447901,coinbase_prologin_log.godaddysites.com,Codepoint U+005F not allowed at position 9 in 'coinbase_prologin_log.godaddysites.com'
+9447888,cuuibase_prou_logi.godaddysites.com,Codepoint U+005F not allowed at position 9 in 'cuuibase_prou_logi.godaddysites.com'
+9434951,210.71.197.175,ip_address_not_domain
+9379363,134.122.137.206,ip_address_not_domain
+9345885,108.163.251.91,ip_address_not_domain
+9312561,www.kucoin_-login.godaddysites.com,Codepoint U+005F not allowed at position 11 in 'www.kucoin_-login.godaddysites.com'
+9302471,site-exouds_webs.teachable.com,Codepoint U+005F not allowed at position 12 in 'site-exouds_webs.teachable.com'
+9302460,en_us-official.teachable.com,Codepoint U+005F not allowed at position 3 in 'en_us-official.teachable.com'
+9293187,kukoin_logiusaa.godaddysites.com,Codepoint U+005F not allowed at position 7 in 'kukoin_logiusaa.godaddysites.com'
+9290475,kuconi_exchang.godaddysites.com,Codepoint U+005F not allowed at position 7 in 'kuconi_exchang.godaddysites.com'
+9249493,uphold_logp_us.godaddysites.com,Codepoint U+005F not allowed at position 7 in 'uphold_logp_us.godaddysites.com'
+9249494,uphold_logp_us.godaddysites.com,Codepoint U+005F not allowed at position 7 in 'uphold_logp_us.godaddysites.com'
+9249289,us-mettaa-mask_loggin.godaddysites.com,Codepoint U+005F not allowed at position 15 in 'us-mettaa-mask_loggin.godaddysites.com'
+9249290,us-mettaa-mask_loggin.godaddysites.com,Codepoint U+005F not allowed at position 15 in 'us-mettaa-mask_loggin.godaddysites.com'
+9247206,bridge_trezo-cdn.teachable.com,Codepoint U+005F not allowed at position 7 in 'bridge_trezo-cdn.teachable.com'
+9190358,s3.ap-northeast-2.amazonaws.com,no_registrable_domain_in_frozen_psl
+9186145,s3.us-east-2.amazonaws.com,no_registrable_domain_in_frozen_psl
+9153543,mailer_b.godaddysites.com,Codepoint U+005F not allowed at position 7 in 'mailer_b.godaddysites.com'
+8990135,inventory_management_186.jetadmin.io,Codepoint U+005F not allowed at position 10 in 'inventory_management_186.jetadmin.io'
+8897930,info_bespokepackaging_biz-dot-mm-event4.appspot.com,Codepoint U+005F not allowed at position 5 in 'info_bespokepackaging_biz-dot-mm-event4.appspot.com'
+8739752,xs--ee.blogspot.com,Label has disallowed hyphens in 3rd and 4th position
+8618458,103-219-58-100_s-23-215-0-13_ts-1718634508-clienttons-s.akamaihd.net,Codepoint U+005F not allowed at position 15 in '103-219-58-100_s-23-215-0-13_ts-1718634508-clienttons-s.akamaihd.net'
+8610691,iamallama.com,no_registrable_domain_in_frozen_psl
+8610689,iamallama.com,no_registrable_domain_in_frozen_psl
+8610061,from-ia.com,no_registrable_domain_in_frozen_psl
+8610060,from-ia.com,no_registrable_domain_in_frozen_psl
+8552055,43.156.0.130,ip_address_not_domain
+8437514,43.134.178.58,ip_address_not_domain
+8432430,49.51.43.12,ip_address_not_domain
+8432431,49.51.43.12,ip_address_not_domain
+8427084,43.156.0.130,ip_address_not_domain
+8295019,43.156.0.130,ip_address_not_domain
+8295017,43.156.0.130,ip_address_not_domain
+8257690,213.60.255.191,ip_address_not_domain
+8180164,43.159.39.69,ip_address_not_domain
+8119673,reduce-repair-.start.page,Label must not start or end with a hyphen
+8104176,49.51.43.12,ip_address_not_domain
+8104175,49.51.43.12,ip_address_not_domain
+8104173,49.51.43.12,ip_address_not_domain
+8104172,49.51.43.12,ip_address_not_domain
+8103302,49.51.43.12,ip_address_not_domain
+8103301,49.51.43.12,ip_address_not_domain
+8101018,43.159.37.67,ip_address_not_domain
+8098330,144.217.58.192,ip_address_not_domain
+8090106,106.15.183.184,ip_address_not_domain
+8089885,s3.amazonaws.com,no_registrable_domain_in_frozen_psl
+8087067,49.51.43.12,ip_address_not_domain
+8087066,49.51.43.12,ip_address_not_domain
+8087065,49.51.43.12,ip_address_not_domain
+8087064,49.51.43.12,ip_address_not_domain
+8087016,43.159.39.69,ip_address_not_domain
+8087015,43.159.39.69,ip_address_not_domain
+8087014,43.159.39.69,ip_address_not_domain
+8087013,43.159.39.69,ip_address_not_domain
+8085456,49.51.43.12,ip_address_not_domain
+8085455,49.51.43.12,ip_address_not_domain
+8085445,43.159.39.69,ip_address_not_domain
+8085444,43.159.39.69,ip_address_not_domain
+8085420,43.156.0.130,ip_address_not_domain
+8083565,43.159.39.69,ip_address_not_domain
+8083550,43.156.0.130,ip_address_not_domain
+8083549,43.156.0.130,ip_address_not_domain
+8081887,43.156.0.130,ip_address_not_domain
+8081687,43.156.0.130,ip_address_not_domain
+8081686,43.156.0.130,ip_address_not_domain
+8080759,43.156.0.130,ip_address_not_domain
+8078591,49.51.43.12,ip_address_not_domain
+8078589,43.159.39.69,ip_address_not_domain
+8061972,114.55.101.133,ip_address_not_domain
+8038170,192.169.150.169,ip_address_not_domain
+8031438,ffnnbb_js_loader.rukkibospa5287.workers.dev,Codepoint U+005F not allowed at position 7 in 'ffnnbb_js_loader.rukkibospa5287.workers.dev'
+7345854,52.20.22.249,ip_address_not_domain

@@ -1,0 +1,11 @@
+{
+  "tests_passed": true,
+  "source_score_manifest_verified": true,
+  "source_target_labels_cross_checked_with_raw": true,
+  "bootstrap_seed": 20261210,
+  "bootstrap_replicates": 1000,
+  "ct_human_labels_created": false,
+  "negative_phishing_labels_created": false,
+  "ct_field_metrics_available": false,
+  "ct_review_cases": 94
+}

@@ -1,0 +1,11 @@
+{
+  "case_hosts.csv": "ad4f8fad6bcfc4ab76a5e32460607ea49940f444e3ce1529154450fcdef979f0",
+  "cases.csv": "f162a2c9955b70bc66a6c9f2c39fe69807248453351bcce965023fe084154680",
+  "CT_candidate_sources.csv": "41004c3da3b849d65fc9df0e92491d2ecf27aa9b4344154176d24533a6de3b71",
+  "CT_REVIEW_GUIDE.md": "d14ea0d620815a67c9e607c1896164d4ec838e80ba2d5ec1c41780f0efd41609",
+  "group_rankings.csv": "a219f470f11fa129afd8534d04fc71603963d07b054c93f864d38cf843a01608",
+  "review_status.json": "2065b22986a80677164b7d141429c00e5866d75223cb008e2af20ba3782cef62",
+  "reviewer_A.csv": "6933d60e0cdd694b48364de9cf529456bf64bbae627646b0f61ee7d7b7adc7c1",
+  "reviewer_B.csv": "6933d60e0cdd694b48364de9cf529456bf64bbae627646b0f61ee7d7b7adc7c1",
+  "selection_config.json": "2ec001b4590ae9c53c5e9cb5622517e7ff2c282bf3c2dfe71dae7ce7381e14a1"
+}

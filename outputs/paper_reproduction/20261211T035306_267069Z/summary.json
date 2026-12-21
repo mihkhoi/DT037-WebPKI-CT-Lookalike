@@ -1,0 +1,63 @@
+{
+  "paper_doi": "10.1093/cybsec/tyaf018",
+  "paper_pdf_sha256": "0d659b925097543548ce198371e29ac1d9e4c63801fdc5066a78281deb1af4b7",
+  "paper_table_page": 12,
+  "paper_ballots_considered": 209,
+  "paper_quorum_ballots": 186,
+  "paper_matrix": [
+    167,
+    7,
+    8,
+    4
+  ],
+  "subset_notices": 10,
+  "subset_quorum": 9,
+  "subset_matrix": [
+    7,
+    1,
+    1,
+    0
+  ],
+  "subset_period": "February–August 2016 convenience subset",
+  "paper_table_period": "January 2014–July 2023",
+  "runs": [
+    {
+      "run": 1,
+      "seconds": 0.018787699999847973,
+      "subset_matrix": [
+        7,
+        1,
+        1,
+        0
+      ],
+      "notice_results_verified": 10
+    },
+    {
+      "run": 2,
+      "seconds": 0.016373399999793037,
+      "subset_matrix": [
+        7,
+        1,
+        1,
+        0
+      ],
+      "notice_results_verified": 10
+    },
+    {
+      "run": 3,
+      "seconds": 0.016710699999748613,
+      "subset_matrix": [
+        7,
+        1,
+        1,
+        0
+      ],
+      "notice_results_verified": 10
+    }
+  ],
+  "elapsed_seconds": 0.05386790000011388,
+  "full_paper_dataset_reproduced": false,
+  "scope": "selective method reproduction; published aggregates are a separate input, not a reproduced raw dataset",
+  "source_manifest_sha256": "5e7339c892c44a5218127ee0de4aed21a19d98dfd3daf3dcb10f78d7d5ac5502",
+  "script_sha256": "e3a26d51af0fb198d879c151c7a041307406588174000deffcc8d398b3f075e0"
+}

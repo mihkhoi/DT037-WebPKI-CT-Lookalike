@@ -1,0 +1,5 @@
+browser_threshold,ca_threshold,ballots
+met,met,167
+met,not_met,7
+not_met,met,8
+not_met,not_met,4

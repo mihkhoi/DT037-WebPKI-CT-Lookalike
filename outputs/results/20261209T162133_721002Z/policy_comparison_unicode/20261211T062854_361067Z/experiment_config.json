@@ -1,0 +1,102 @@
+{
+  "executed_at_utc": "2026-12-11T06:28:54.361377+00:00",
+  "runs": 3,
+  "ct_run_id": "20261209T162133_721002Z",
+  "phishtank_snapshot_id": "20261210",
+  "policies": {
+    "B0": "ASCII registration-label Levenshtein",
+    "B1": "ASCII max(Levenshtein, Jaro-Winkler)",
+    "B1_U": "max(Levenshtein, Jaro-Winkler) on Unicode comparison skeletons",
+    "B1_S": "max(B1, exact whole ASCII subdomain-label signal)",
+    "B2": "max(B1_U, exact whole Unicode-skeleton subdomain-label signal)"
+  },
+  "policy_order": [
+    "B0",
+    "B1",
+    "B1_U",
+    "B1_S",
+    "B2"
+  ],
+  "threshold": 0.8,
+  "thresholds": [
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    0.95,
+    1.0
+  ],
+  "threshold_status": "illustrative_not_optimized",
+  "unicode": {
+    "source_url": "https://www.unicode.org/Public/security/latest/confusables.txt",
+    "retrieved_at_utc": "2026-12-10T01:31:36.158158+00:00",
+    "table_version": "18.0.0",
+    "sha256": "6ed3ee967c9dfdf6677d563c9985182fbc50a2efb7d6059cd57b2e2ce18f5b92",
+    "terms_url": "https://www.unicode.org/terms_of_use.html",
+    "mapping_count": 6712,
+    "python_unicode_version": "16.0.0",
+    "idna_version": "3.20",
+    "comparison": "NFD(casefold) -> single-pass mapping -> NFD"
+  },
+  "jaro_winkler_prefix_weight": 0.1,
+  "exact_subdomain_signal": 1.0,
+  "tie_break": "maximum score, then brand name",
+  "seed": null,
+  "seed_note": "Deterministic rules; no random sampling or training in this script.",
+  "environment": {
+    "python": "3.14.0 (tags/v3.14.0:ebf955d, Oct  7 2025, 10:15:03) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "packages": {
+      "asn1crypto": "1.5.1",
+      "certifi": "2026.11.20",
+      "cffi": "2.1.1",
+      "charset-normalizer": "3.5.3",
+      "contourpy": "1.4.0",
+      "cryptography": "50.0.2",
+      "cycler": "0.12.1",
+      "filelock": "4.4.1",
+      "fonttools": "4.69.1",
+      "idna": "3.20",
+      "kiwisolver": "1.5.1",
+      "matplotlib": "3.11.2",
+      "numpy": "2.5.5",
+      "packaging": "26.4",
+      "pillow": "13.0.0",
+      "pip": "25.2",
+      "pycparser": "3.12",
+      "pyparsing": "3.3.3",
+      "python-dateutil": "4.0.0",
+      "RapidFuzz": "3.14.6",
+      "requests": "2.34.2",
+      "requests-file": "3.0.1",
+      "tldextract": "5.4.0",
+      "tzdata": "2026.6",
+      "urllib3": "2.8.0"
+    }
+  },
+  "input_sha256": {
+    "data/brands.csv": "184272d6e3d2441c75543867131db101b525fd0e8271226d3ce7e947cb09574f",
+    "data/processed/20261209T162133_721002Z/candidates.csv": "100eb00f5bfd4358cb5002fcf02166c3d1e4cb06d38e3f3d1eedec1edb187062",
+    "data/processed/phishtank/20261210/phishtank_hosts.csv": "d3e3524b7651f9593ed63c24e168accf7c7318f3ac9ac4574409d8e504d49bc0",
+    "data/raw/public_suffix_list.dat": "722081d75d499e0dda094d86342f7456bef8fac92585ce8c69d34d3ef39ca3fc",
+    "data/raw/unicode/confusables.txt": "6ed3ee967c9dfdf6677d563c9985182fbc50a2efb7d6059cd57b2e2ce18f5b92",
+    "data/raw/unicode/confusables.metadata.json": "fd2481ec88eba59a73729530825e652863ad9a2e39d4c1b985b0843ae6079486"
+  },
+  "code_sha256": {
+    "09_compare_unicode.py": "e4428474deb134373f5a511a499cab640d7a0e75629da582c36326f318c847be",
+    "domain_utils.py": "9fb65b666d3ef88a6fe5f63b79f6bf83187fa044cc01766e33b26d83c7ef2808",
+    "scoring_utils.py": "5c4229e139c572b9aa51aa889008af4eb3a755212fc988542459b55753a15b2d",
+    "scoring_unicode_utils.py": "51172a32a51d7439b2a4ff0e1fd93624e36dccda7974304ac2627d2e5283ba61",
+    "tests/test_scoring_unicode.py": "cc779c26ade81514a2460a3355966c1e310f420dad4e55f076184ceb79c24531"
+  },
+  "limitations": [
+    "Counts describe review workload, not precision or phishing accuracy.",
+    "PhishTank reference labels apply to reported URLs, not all URLs on their hosts.",
+    "Catalogue matching is a filtering heuristic, not a safe-domain label.",
+    "Three processes measure determinism and computation cost, not independent detection quality.",
+    "Policy order is fixed; the shared skeleton cache warms within each process. Timings are order-dependent.",
+    "Skeleton feature is not a claim of full UTS #39 conformance; Unicode table and Python versions are separate.",
+    "Current snapshots are exploratory/development data; no new held-out accuracy claim is made."
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "historical_snapshot_cases_reverified": 3,
+  "original_CT_source_files_hash_checked": 140,
+  "proofs_match_frozen_STH_roots": true,
+  "network_requests_during_verification": 0,
+  "model_inputs_match": true
+}

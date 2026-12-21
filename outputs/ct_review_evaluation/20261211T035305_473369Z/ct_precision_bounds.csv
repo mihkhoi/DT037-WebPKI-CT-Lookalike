@@ -1,0 +1,16 @@
+﻿policy,k_requested,k_effective,known_labels,unknown_labels,known_positive,precision_at_k,precision_lower_bound,precision_upper_bound,precision_ci_low,precision_ci_high,ci_status,ci_registered_clusters,ndcg_at_k_union_pool,status
+B0,10,10,0,10,0,,0.0,1.0,,,incomplete_labels,0,,needs_human_labels
+B0,25,25,0,25,0,,0.0,1.0,,,incomplete_labels,0,,needs_human_labels
+B0,50,50,0,50,0,,0.0,1.0,,,incomplete_labels,0,,needs_human_labels
+B1,10,10,0,10,0,,0.0,1.0,,,incomplete_labels,0,,needs_human_labels
+B1,25,25,0,25,0,,0.0,1.0,,,incomplete_labels,0,,needs_human_labels
+B1,50,50,0,50,0,,0.0,1.0,,,incomplete_labels,0,,needs_human_labels
+B1_U,10,10,0,10,0,,0.0,1.0,,,incomplete_labels,0,,needs_human_labels
+B1_U,25,25,0,25,0,,0.0,1.0,,,incomplete_labels,0,,needs_human_labels
+B1_U,50,50,0,50,0,,0.0,1.0,,,incomplete_labels,0,,needs_human_labels
+B1_S,10,10,0,10,0,,0.0,1.0,,,incomplete_labels,0,,needs_human_labels
+B1_S,25,25,0,25,0,,0.0,1.0,,,incomplete_labels,0,,needs_human_labels
+B1_S,50,50,0,50,0,,0.0,1.0,,,incomplete_labels,0,,needs_human_labels
+B2,10,10,0,10,0,,0.0,1.0,,,incomplete_labels,0,,needs_human_labels
+B2,25,25,0,25,0,,0.0,1.0,,,incomplete_labels,0,,needs_human_labels
+B2,50,50,0,50,0,,0.0,1.0,,,incomplete_labels,0,,needs_human_labels

@@ -1,0 +1,21 @@
+{
+  "review_cases": 94,
+  "records_A": 0,
+  "records_B": 0,
+  "consensus_status_counts": {
+    "missing_review": 94
+  },
+  "all_union_cases_resolved": false,
+  "union_positive_cases": null,
+  "two_form_records": 0,
+  "binary_certain_pairs": 0,
+  "binary_agreement": null,
+  "binary_cohen_kappa": null,
+  "exact_category_agreement": null,
+  "reviewer_identity_is_self_declared": true,
+  "human_independence_not_automatically_verified": true,
+  "phishing_detection_precision": null,
+  "scope": "name-brand resemblance at fixed group ranking; not maliciousness or population prevalence",
+  "ndcg_universe": "fixed union of top-50 groups from five policies, not the entire CT population",
+  "ci_scope": "descriptive registered-domain cluster bootstrap within each fully labelled selected top-k; seed 20261211, 1000 draws"
+}

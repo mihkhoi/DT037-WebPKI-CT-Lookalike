@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "mode": "live",
+  "exported_at_utc": "2026-12-11T06:18:50.888390+00:00",
+  "metadata": {
+    "fingerprint": "8710419cee814bea836b46521ef41de832138047c0028d12c8fb19a206569fcd",
+    "mode": "live",
+    "created_at_utc": "2026-12-11T06:18:36.234159+00:00"
+  },
+  "logs": [
+    {
+      "log_id": "yzj3FYl8hKFEX1vB3fvJbvKaWc1HCmkFhbDLFMMUWOc=",
+      "operator": "Cloudflare",
+      "definition": {
+        "description": "Cloudflare Nimbus2026",
+        "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE2FxhT6xq0iCATopC9gStS9SxHHmOKTLeaVNZ661488Aq8tARXQV+6+jB0983v5FkRm4OJxPqu29GJ1iG70Ahow==",
+        "log_id": "yzj3FYl8hKFEX1vB3fvJbvKaWc1HCmkFhbDLFMMUWOc=",
+        "mmd": 86400,
+        "name": "cloudflare_nimbus2026",
+        "operator": "Cloudflare",
+        "state": {
+          "usable": {
+            "timestamp": "2024-11-08T18:00:00Z"
+          }
+        },
+        "state_name": "usable",
+        "temporal_interval": {
+          "end_exclusive": "2027-01-01T00:00:00Z",
+          "start_inclusive": "2026-01-01T00:00:00Z"
+        },
+        "url": "https://ct.cloudflare.com/logs/nimbus2026/"
+      },
+      "first_index": 6884489605,
+      "next_index": 6884489669,
+      "head": {
+        "sha256_root_hash": "Dja2iwxa7QNqoJte1lRPtgmZft3+ZJnNX5cyvFA6K3s=",
+        "timestamp": 1796967707338,
+        "tree_head_signature": "BAMASDBGAiEAufuJi/5ZKNcncPhghB8jm2BIFBQl97XMIjl/KUuGf1UCIQDLRjSUzu19STC527jHwAMfNF/aBkCM+TM7w1XW/v+rMg==",
+        "tree_size": 6884489669
+      },
+      "last_poll_at": "2026-12-11T06:18:44.755015+00:00",
+      "last_error": ""
+    },
+    {
+      "log_id": "wjF+V0UZo0XufzjespBB68fCIVoiv3/Vta12mtkOUs0=",
+      "operator": "DigiCert",
+      "definition": {
+        "description": "DigiCert Wyvern2026h2",
+        "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEenPbSvLeT+zhFBu+pqk8IbhFEs16iCaRIFb1STLDdWzL6XwTdTWcbOzxMTzB3puME5K3rT0PoZyPSM50JxgjmQ==",
+        "log_id": "wjF+V0UZo0XufzjespBB68fCIVoiv3/Vta12mtkOUs0=",
+        "mmd": 86400,
+        "name": "digicert_wyvern2026h2",
+        "operator": "DigiCert",
+        "state": {
+          "usable": {
+            "timestamp": "2024-11-08T00:00:00Z"
+          }
+        },
+        "state_name": "usable",
+        "temporal_interval": {
+          "end_exclusive": "2027-01-01T00:00:00Z",
+          "start_inclusive": "2026-07-01T00:00:00Z"
+        },
+        "url": "https://wyvern.ct.digicert.com/2026h2/"
+      },
+      "first_index": 2275279110,
+      "next_index": 2275279238,
+      "head": {
+        "sha256_root_hash": "aKton3vx4t4eXDk4Ysdlxk6k6ohRKTrt/DdjG+BxTPI=",
+        "timestamp": 1796969923228,
+        "tree_head_signature": "BAMARzBFAiEAy/Xs6xUnz4EBpY00tVeQzDwuiM1b/M+NWFgjGMYftYsCIAjOh1XQdbMfhN6ed9OAcSgMWbMzrAS/fjhAKaqmdVJV",
+        "tree_size": 2275279262
+      },
+      "last_poll_at": "2026-12-11T06:18:50.512057+00:00",
+      "last_error": ""
+    }
+  ],
+  "alerts": [],
+  "total_alerts": 0,
+  "truncated": false,
+  "entries": 192,
+  "private_notes_included": false,
+  "research_labels_created": 0,
+  "scope": "operational name-priority decisions and triage states, not phishing ground truth"
+}

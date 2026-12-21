@@ -1,0 +1,8 @@
+{
+  "consensus.csv": "63cb2d89c1e60e24bcc50238d095e6dbbb26da8b4d399f485366713739ce80de",
+  "ct_precision_bounds.csv": "0a3e45ee691c2261305aa8e7f14fa220e068005f980c8796008a674d21082c40",
+  "evaluation_config.json": "54d3d758d25edbd00b7751ceb4c0d245bc0adc37f4929719de7bc2ef04a88573",
+  "review_outcome_categories.csv": "bad96d74c3dd8ce1e5f54b3b29f33e06a34c6f5849c5dc6438b5c999521e3a52",
+  "review_state_snapshot.json": "f7e8288dc5bf7a3b42b00826f6a633e5293aa1cf53337ab6b3f7d66cf3fec607",
+  "summary.json": "d1fe4632844f0cee329b9544f64c97ad6501934f658a6e559a9f3c2807dbc78e"
+}

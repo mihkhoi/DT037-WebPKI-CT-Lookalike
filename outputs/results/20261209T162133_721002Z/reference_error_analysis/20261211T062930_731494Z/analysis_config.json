@@ -1,0 +1,42 @@
+{
+  "executed_at_utc": "2026-12-11T06:29:38.585324+00:00",
+  "source_evaluation": "outputs/results/20261209T162133_721002Z/reference_evaluation/20261211T062919_280247Z",
+  "source_manifest_sha256": "ffb2f6fdd07afae4fd7f65d6cd46bf8cd8518c990ba09864464b5612cc11a229",
+  "code_sha256": "7375097d748e5ea17a9b33b69e8706378972552c0590a37ec2896d47d5dddff6",
+  "signal_priority": [
+    "registered_exact",
+    "subdomain_exact",
+    "registered_contains_token",
+    "subdomain_contains_token",
+    "url_remainder_token_only",
+    "no_literal_target_token",
+    "normalization_excluded"
+  ],
+  "comparisons": [
+    [
+      "B1",
+      "B2"
+    ],
+    [
+      "B1",
+      "B1_U"
+    ],
+    [
+      "B1",
+      "B1_S"
+    ],
+    [
+      "B1_U",
+      "B2"
+    ],
+    [
+      "B0",
+      "B2"
+    ]
+  ],
+  "post_hoc_diagnostic": true,
+  "new_labels_created": false,
+  "models_or_thresholds_changed": false,
+  "candidate_websites_contacted": false,
+  "outputs_exclude_raw_URL_paths_and_queries": true
+}

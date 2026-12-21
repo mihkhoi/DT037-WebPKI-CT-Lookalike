@@ -1,0 +1,9 @@
+{
+  "B0_B1_B1_S_match_step08": true,
+  "checked_rows": {
+    "CT": 12615,
+    "PhishTank": 47004
+  },
+  "B2_ge_B1_U": true,
+  "test_fixtures_added_to_datasets": false
+}

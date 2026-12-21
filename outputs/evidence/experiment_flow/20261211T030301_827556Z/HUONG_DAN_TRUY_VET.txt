@@ -1,0 +1,17 @@
+DT037 — LUỒNG DỮ LIỆU VÀ BẰNG CHỨNG CỦA CHÍNH SNAPSHOT THỰC NGHIỆM
+
+1. experiment_data_flow.png/svg: hai nhánh CT và PhishTank có số đếm lấy từ tệp nguồn.
+2. frozen_CT_source_hashes.json: đã đọc lại toàn bộ JSON CT, kiểm checksum, giải mã và khớp từng danh sách DNS với bảng bước03.
+3. snapshot_trace_cases.json: ba ví dụ chọn theo chỉ số, mỗi operator một leaf có DNS hợp lệ; không chọn theo điểm cao.
+4. Trong mỗi ví dụ, mở raw/<operator>/entries.json và xem phần tử entry_offset. So sánh raw_dns_name, normalized và scores với file điểm đã lưu.
+5. raw/<operator>/sth.json là đầu cây đã ký của lần thu gốc. proof.json tải sau, nhưng được kiểm với CHÍNH root và tree_size gốc đó.
+6. Ba leaf đại diện có proof, không phải toàn bộ 3.072 leaf đã có proof riêng. Không xác minh chuỗi TLS hoặc nhãn giả mạo.
+7. PhishTank gzip và metadata là bản gốc công khai được dùng trong thí nghiệm; không bấm truy cập các URL nghi vấn trong dữ liệu.
+
+CÁC MỐC THỜI GIAN
+ct_timestamp_utc: thời điểm leaf ghi nhận trong CT. original_download_at_utc: lúc dự án thu snapshot.
+proof_retrieved_at_utc: lúc kiểm chứng bổ sung; không dùng mốc này như thời gian phát hiện hoặc cấp chứng thư.
+Google là log readonly và các leaf cũ; không gọi các leaf đó là chứng thư mới được cấp hôm nay.
+
+Bản thu polling hiện tại nằm riêng trong outputs/evidence/dataflow. Không trộn số đếm của phiên nhỏ đó vào bảng kết quả nghiên cứu.
+Chạy --verify <thư mục này> để kiểm lại ngoại tuyến. Cần cùng phiên bản mã, PSL, danh mục và Unicode đã ghi trong local_inputs.json.

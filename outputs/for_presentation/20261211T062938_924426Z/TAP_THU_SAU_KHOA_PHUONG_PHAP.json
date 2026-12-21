@@ -1,0 +1,27 @@
+{
+  "registered_protocol_sha256": "bcad962984c967a50af02af63ddfa74e783ee26dc4e613f6a2febce0dd5bd34d",
+  "capture": "outputs/evidence/dataflow/20261211T033937_773068Z",
+  "verification": {
+    "manifest_files_verified": 62,
+    "sampled_leaf_proofs_reverified": 7,
+    "signed_heads_reverified": 9,
+    "trace_recomputed": true,
+    "network_requests_during_verification": 0
+  },
+  "eligible_observations": 399,
+  "eligible_hosts": 399,
+  "eligible_registered_groups": 118,
+  "excluded_observations": 621,
+  "exclusion_counts": {
+    "log_not_usable_at_capture": 101,
+    "leaf_before_protocol_registration": 217,
+    "registered_domain_seen_in_development": 303
+  },
+  "development_registered_groups": 12869,
+  "review_cases": 111,
+  "labels_created": 0,
+  "precision_at_k": null,
+  "ndcg": null,
+  "scope": "prospective time-and-group filtered pool; quality unmeasured until real reviews",
+  "sampling_limit": "short bounded polling; 3 cycles are correlated, not independent folds; representative proof coverage only"
+}

@@ -1,0 +1,12 @@
+{
+  "source_url": "https://ct.googleapis.com/logs/us1/argon2026h2/ct/v1/get-entry-and-proof?leaf_index=3501949733&tree_size=3501950757",
+  "requested_at_utc": "2026-12-11T03:03:02.629023+00:00",
+  "retrieved_at_utc": "2026-12-11T03:03:04.106742+00:00",
+  "status": 200,
+  "content_type": "application/json",
+  "etag": null,
+  "attempts": 1,
+  "sha256": "b79ca4c0a014f0638248fc454df321ecf1fcb441b5d10b2fa849b350cca11371",
+  "bytes": 7523,
+  "request_seconds_including_retries": 1.4777165999998942
+}

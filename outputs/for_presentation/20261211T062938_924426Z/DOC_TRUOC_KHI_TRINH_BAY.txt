@@ -1,0 +1,53 @@
+DT037 — HÌNH VÀ BẢNG CHO BÁO CÁO
+
+Gói này sao chép nguyên hình và bảng từ các phiên chạy đã kiểm checksum; không điền lại số liệu bằng tay.
+NGUON_HINH.csv chỉ rõ bảng nguồn, đường dẫn gốc, checksum và phạm vi của từng hình.
+
+GỢI Ý TRÌNH BÀY
+1. Nêu bài toán, CT và giới hạn danh mục 10 thương hiệu.
+2. Giới thiệu dữ liệu thật và luồng lọc (BANG_06). Google CT trong mẫu là lịch sử chỉ đọc; ngày tải khác thời điểm leaf.
+3. Giải thích B0, B1, B1_U, B1_S, B2 và cách giữ riêng danh tính DNS với biểu diễn so sánh.
+4. Dùng hình 01–02 để nói về số tên và số nhóm cần xem xét, không gọi là số phát hiện đúng.
+5. Dùng hình 03–05 để nói về đối chiếu thương hiệu nguồn trên 544 cặp tham chiếu sau chuẩn hóa.
+6. Hình 06 chỉ đo truy hồi thương hiệu trong 466 hostname nhất quán trong snapshot. Macro gồm 8 query có tham chiếu; GitHub/Spotify để NA.
+7. Hình 07 giữ cả lợi ích và tổn thất: B1→B2 có 40 cặp mới khớp, 15 cặp mất khớp, tăng ròng 25; không phải 40 vụ phishing được xác minh.
+8. Hình 08 chỉ là vị trí token trong chuỗi. Không thấy token nguyên vẹn không có nghĩa tên miền không look-alike.
+
+CÁC GIỚI HẠN PHẢI NÓI
+Các snapshot đã được khám phá; chưa phải một tập test độc lập chưa xem.
+PhishTank gán nhãn URL và thương hiệu được báo cáo, không xác nhận mọi nội dung trên hostname.
+Chưa có nhãn người duyệt độc lập cho CT: precision@k thực địa và nDCG bằng nhãn người vẫn chưa tính. Không dùng P@k hình06 thay thế.
+Ngưỡng 0,8 là minh họa, chưa tối ưu. CI bootstrap mô tả biến thiên trong tập tham chiếu, không chứng minh vượt paper.
+Trong 544 cặp tham chiếu phù hợp không có hostname IDN: chưa dùng các cải thiện ở tập này để kết luận phát hiện IDN đồng hình tốt hơn.
+Ba tiến trình ở bước 09 đo tính xác định và chi phí, không thay cross-validation chất lượng. Chưa có time-to-alert từ các phép chạy batch.
+
+PHIẾU DUYỆT CT
+D:\Code\an toan va bao mat he thong thong tin\dt037-tu-lam\outputs\results\20261209T162133_721002Z\reference_evaluation\20261211T062919_280247Z\review_packet
+Có 94 hồ sơ, hai phiếu A/B còn trống. Sao chép phiếu để người thật điền, giữ nguyên gói nguồn. Không điền hai vai AI thành hai người.
+
+BẰNG CHỨNG LUỒNG DỮ LIỆU
+{
+  "experiment_flow": {
+    "original": "outputs/evidence/experiment_flow/20261211T030301_827556Z",
+    "local_copy": "CHUNG_CU_SNAPSHOT"
+  },
+  "dataflow": {
+    "original": "outputs/evidence/dataflow/20261211T033937_773068Z",
+    "local_copy": "CHUNG_CU_PHIEN_THU"
+  }
+}
+Hình00 là luồng snapshot thực nghiệm: 3.072 mục CT và42.164 hồ sơ URL PhishTank. Đọc CHUNG_CU_SNAPSHOT/HUONG_DAN_TRUY_VET.txt.
+Hình09 là phiên polling riêng ngày11/12. Đọc CHUNG_CU_PHIEN_THU/HUONG_DAN_CHUNG_CU.txt; số đếm của phiên nhỏ khác số liệu thực nghiệm.
+Chữ ký STH và proof chỉ xác nhận phạm vi đã ghi rõ. Có ba leaf đại diện trong snapshot và 7 proof đại diện trong phiên thu được đóng gói; không tuyên bố toàn bộ các leaf đều có proof riêng.
+Các mốc tải là nhật ký của máy. Leaf timestamp, thời điểm tải snapshot và thời điểm lấy proof được giữ riêng; không gọi chúng là thời điểm tấn công.
+
+PHẦN BỔ SUNG CUỐI KỲ
+Hình10 tái hiện quy tắc biểu quyết trên 10 thông báo thật; 9 đủ quorum; ma trận7/1/1/0. Không gọi đó là toàn bộ dữ liệu của tác giả.
+Hình11 và BANG10–11 tách độ trễ quyết định quan sát khỏi chi phí phát lại. Độ trễ cảnh báo ở đây là cờ quyết định trong chương trình, chưa gồm thông báo ra người dùng/polling/proof.
+BANG12 giữ precision/nDCG người duyệt còn thiếu. Khoảng dưới/trên do nhãn thiếu không phải confidence interval.
+GIAO_THUC_TRUOC_KHI_THU và TAP_THU_SAU_KHOA_PHUONG_PHAP mô tả tập CT mới đã lọc thời gian/nhóm. Đây chưa phải số đo chất lượng nếu chưa có nhãn người.
+
+CÁC PHIÊN NGUỒN
+D:\Code\an toan va bao mat he thong thong tin\dt037-tu-lam\outputs\results\20261209T162133_721002Z\policy_comparison_unicode\20261211T062854_361067Z
+D:\Code\an toan va bao mat he thong thong tin\dt037-tu-lam\outputs\results\20261209T162133_721002Z\reference_evaluation\20261211T062919_280247Z
+D:\Code\an toan va bao mat he thong thong tin\dt037-tu-lam\outputs\results\20261209T162133_721002Z\reference_error_analysis\20261211T062930_731494Z

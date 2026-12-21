@@ -1,0 +1,24 @@
+{
+  "session": "20261211T033937_773068Z",
+  "finished_at_utc": "2026-12-11T03:40:06.960587+00:00",
+  "operators": 3,
+  "cycles": 3,
+  "signed_heads_verified": 9,
+  "entries_received_from_API": 320,
+  "representative_inclusion_proofs": 7,
+  "entries_decoded": 320,
+  "dns_name_observations": 1020,
+  "entries_committed": 320,
+  "valid_name_observations": 1020,
+  "unique_candidate_hosts": 990,
+  "policy_decisions": 5100,
+  "B2_review_hosts": 6,
+  "failed_polls": 0,
+  "trace_available": true,
+  "source_log_list_version": "100.0",
+  "historical_readonly_operators": [
+    "Google"
+  ],
+  "no_candidate_sites_contacted": true,
+  "not_a_field_accuracy_evaluation": true
+}

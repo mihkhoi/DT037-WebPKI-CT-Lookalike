@@ -1,0 +1,215 @@
+{
+  "capture": "outputs/evidence/dataflow/20261211T033937_773068Z",
+  "live_observation_latency": [
+    {
+      "operator": "Cloudflare",
+      "n": 217,
+      "p50_ms": 39.263199999368226,
+      "p95_ms": 59.94317999920895,
+      "max_ms": 62.753999999586085
+    },
+    {
+      "operator": "DigiCert",
+      "n": 702,
+      "p50_ms": 33.42075000000477,
+      "p95_ms": 80.73693499977706,
+      "max_ms": 88.33639999920706
+    },
+    {
+      "operator": "Google",
+      "n": 101,
+      "p50_ms": 10.11119999930088,
+      "p95_ms": 21.977599999445374,
+      "max_ms": 23.852399999668705
+    }
+  ],
+  "live_B2_alert_latency": {
+    "n": 6,
+    "p50_ms": 6.460599999627448,
+    "p95_ms": 15.030024999759917,
+    "max_ms": 15.060699999594362
+  },
+  "live_B2_unique_flagged_hosts": 6,
+  "alert_latency_definition": "first B2 review-flag decision per canonical hostname after receiving its batch, before proof/persistence/notification",
+  "notification_delivery_delay_seconds": null,
+  "live_B2_alert_delay_status": "observed_processing_delays_only",
+  "representative_proof_ready_latency": {
+    "n": 7,
+    "p50_ms": 781.1649999994188,
+    "p95_ms": 1389.0690899993388,
+    "max_ms": 1397.6312999993752
+  },
+  "no_issuance_to_alert_or_attack_lead_time_claim": true,
+  "live_timing_scope": "one delay per DNS observation, after all five scores; excludes polling and proof requests; correlated within batches",
+  "replay_timing_scope": "saved SAN observation handed to normalization until score/queue decision; local simulation, excludes network and issuance delay",
+  "replay_runs": [
+    {
+      "run": 1,
+      "policy": "B0",
+      "wall_seconds": 0.5037223999997877,
+      "cpu_seconds": 0.375,
+      "observations": 5241,
+      "unique_hosts": 4205,
+      "queued_unique_hosts": 0,
+      "processing": {
+        "n": 5241,
+        "p50_ms": 0.0928999997995561,
+        "p95_ms": 0.1345999999102787,
+        "max_ms": 1.6946000005191308
+      },
+      "replay_alert_latency": {
+        "n": 0,
+        "p50_ms": null,
+        "p95_ms": null,
+        "max_ms": null
+      },
+      "memory": {
+        "working_set_bytes": 122970112,
+        "peak_process_working_set_bytes": 143867904
+      }
+    },
+    {
+      "run": 1,
+      "policy": "B2",
+      "wall_seconds": 0.6840498999999909,
+      "cpu_seconds": 0.6875,
+      "observations": 5241,
+      "unique_hosts": 4205,
+      "queued_unique_hosts": 28,
+      "processing": {
+        "n": 5241,
+        "p50_ms": 0.13440000020636944,
+        "p95_ms": 0.19280000014987309,
+        "max_ms": 0.29429999995045364
+      },
+      "replay_alert_latency": {
+        "n": 28,
+        "p50_ms": 0.10469999961060239,
+        "p95_ms": 0.15006000035100442,
+        "max_ms": 0.151499999446969
+      },
+      "memory": {
+        "working_set_bytes": 122994688,
+        "peak_process_working_set_bytes": 143867904
+      }
+    },
+    {
+      "run": 2,
+      "policy": "B2",
+      "wall_seconds": 0.6709617000005892,
+      "cpu_seconds": 0.671875,
+      "observations": 5241,
+      "unique_hosts": 4205,
+      "queued_unique_hosts": 28,
+      "processing": {
+        "n": 5241,
+        "p50_ms": 0.13109999963489827,
+        "p95_ms": 0.18769999951473437,
+        "max_ms": 0.3281999997852836
+      },
+      "replay_alert_latency": {
+        "n": 28,
+        "p50_ms": 0.10280000060447492,
+        "p95_ms": 0.14642500027548522,
+        "max_ms": 0.17860000025393674
+      },
+      "memory": {
+        "working_set_bytes": 122994688,
+        "peak_process_working_set_bytes": 143867904
+      }
+    },
+    {
+      "run": 2,
+      "policy": "B0",
+      "wall_seconds": 0.4897378000005119,
+      "cpu_seconds": 0.46875,
+      "observations": 5241,
+      "unique_hosts": 4205,
+      "queued_unique_hosts": 0,
+      "processing": {
+        "n": 5241,
+        "p50_ms": 0.0928999997995561,
+        "p95_ms": 0.13020000005781185,
+        "max_ms": 0.418599999647995
+      },
+      "replay_alert_latency": {
+        "n": 0,
+        "p50_ms": null,
+        "p95_ms": null,
+        "max_ms": null
+      },
+      "memory": {
+        "working_set_bytes": 122994688,
+        "peak_process_working_set_bytes": 143867904
+      }
+    },
+    {
+      "run": 3,
+      "policy": "B0",
+      "wall_seconds": 0.5073354000005565,
+      "cpu_seconds": 0.5,
+      "observations": 5241,
+      "unique_hosts": 4205,
+      "queued_unique_hosts": 0,
+      "processing": {
+        "n": 5241,
+        "p50_ms": 0.0928999997995561,
+        "p95_ms": 0.13409999974101083,
+        "max_ms": 0.462599999991653
+      },
+      "replay_alert_latency": {
+        "n": 0,
+        "p50_ms": null,
+        "p95_ms": null,
+        "max_ms": null
+      },
+      "memory": {
+        "working_set_bytes": 122994688,
+        "peak_process_working_set_bytes": 143867904
+      }
+    },
+    {
+      "run": 3,
+      "policy": "B2",
+      "wall_seconds": 0.6991378000002442,
+      "cpu_seconds": 0.671875,
+      "observations": 5241,
+      "unique_hosts": 4205,
+      "queued_unique_hosts": 28,
+      "processing": {
+        "n": 5241,
+        "p50_ms": 0.1312000003963476,
+        "p95_ms": 0.2316999998583924,
+        "max_ms": 0.4776999994646758
+      },
+      "replay_alert_latency": {
+        "n": 28,
+        "p50_ms": 0.10334999979022541,
+        "p95_ms": 0.19842999963657337,
+        "max_ms": 0.4318000001148903
+      },
+      "memory": {
+        "working_set_bytes": 122146816,
+        "peak_process_working_set_bytes": 143867904
+      }
+    }
+  ],
+  "replay_order": "B0,B2 / B2,B0 / B0,B2; one process, first run can include cache initialization",
+  "memory_scope": "process working set and cumulative peak, including Python/libraries; not isolated per-policy allocations",
+  "environment": {
+    "python": "3.14.0 (tags/v3.14.0:ebf955d, Oct  7 2025, 10:15:03) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+    "logical_cpus": 32
+  },
+  "threshold": 0.8,
+  "threshold_was_not_tuned": true,
+  "script_sha256": "048e968194f298cb237ecae3620fc67b7cfa724cba9e36a8b08d22cebe9d8b17",
+  "input_sha256": {
+    "outputs\\evidence\\dataflow\\20261211T033937_773068Z\\policy_decisions.csv": "efc4e780d9836e134f72a41dcbf0b2cfe72219eba083e5613394c5518997a1ba",
+    "outputs\\evidence\\dataflow\\20261211T033937_773068Z\\normalized_observations.csv": "0b1367908bbfedf7aa92efc5c14c28d1d4a9101055821c684588f0805c9d09aa",
+    "outputs\\evidence\\dataflow\\20261211T033937_773068Z\\batches.json": "b30ac9778890d90a4b563e3df72376b64f2b92d6ad9e38f41d1f6157e0aec0a0",
+    "data\\processed\\20261209T162133_721002Z\\domain_observations.csv": "e936147931aa15cb871a1826cb257bdf11176594bee2ec17f9a0da83346ad799",
+    "outputs\\results\\20261209T162133_721002Z\\policy_comparison_unicode\\20261211T035131_991333Z\\run-1\\CT_scores.csv": "669480bff453a7c22a435a26655ad841b5c879462fa671d1f1a2b69b44756450"
+  }
+}

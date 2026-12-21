@@ -1,0 +1,10 @@
+{
+  "protocol": "D:\\Code\\an toan va bao mat he thong thong tin\\dt037-tu-lam\\outputs\\prospective_evaluation\\20261211T033937_061763Z\\registered_protocol.json",
+  "capture": "D:\\Code\\an toan va bao mat he thong thong tin\\dt037-tu-lam\\outputs\\evidence\\dataflow\\20261211T033937_773068Z",
+  "top_k_per_policy": 50,
+  "labels_created": false,
+  "group_unit": [
+    "brand",
+    "registered_domain"
+  ]
+}

@@ -1,0 +1,93 @@
+[
+  {
+    "operator": "Google",
+    "cycle": 1,
+    "start_index": 3501950693,
+    "entries_received": 27,
+    "proved_leaf_index": 3501950693,
+    "sth_file": "raw/Google/cycle-1/sth.json",
+    "entries_file": "raw/Google/cycle-1/entries_3501950693_3501950756.json",
+    "proof_file": "raw/Google/cycle-1/proof_3501950693.json",
+    "sth_signature_verified": true,
+    "representative_inclusion_verified": true,
+    "receive_to_evidence_ready_seconds": 1.3690905999992538
+  },
+  {
+    "operator": "Google",
+    "cycle": 1,
+    "start_index": 3501950720,
+    "entries_received": 32,
+    "proved_leaf_index": 3501950720,
+    "sth_file": "raw/Google/cycle-1/sth.json",
+    "entries_file": "raw/Google/cycle-1/entries_3501950720_3501950756.json",
+    "proof_file": "raw/Google/cycle-1/proof_3501950720.json",
+    "sth_signature_verified": true,
+    "representative_inclusion_verified": true,
+    "receive_to_evidence_ready_seconds": 1.3976312999993752
+  },
+  {
+    "operator": "Google",
+    "cycle": 1,
+    "start_index": 3501950752,
+    "entries_received": 5,
+    "proved_leaf_index": 3501950752,
+    "sth_file": "raw/Google/cycle-1/sth.json",
+    "entries_file": "raw/Google/cycle-1/entries_3501950752_3501950756.json",
+    "proof_file": "raw/Google/cycle-1/proof_3501950752.json",
+    "sth_signature_verified": true,
+    "representative_inclusion_verified": true,
+    "receive_to_evidence_ready_seconds": 1.3293926999995165
+  },
+  {
+    "operator": "Cloudflare",
+    "cycle": 1,
+    "start_index": 6884080645,
+    "entries_received": 64,
+    "proved_leaf_index": 6884080645,
+    "sth_file": "raw/Cloudflare/cycle-1/sth.json",
+    "entries_file": "raw/Cloudflare/cycle-1/entries_6884080645_6884080708.json",
+    "proof_file": "raw/Cloudflare/cycle-1/proof_6884080645.json",
+    "sth_signature_verified": true,
+    "representative_inclusion_verified": true,
+    "receive_to_evidence_ready_seconds": 0.7811649999994188
+  },
+  {
+    "operator": "DigiCert",
+    "cycle": 1,
+    "start_index": 2275116327,
+    "entries_received": 64,
+    "proved_leaf_index": 2275116327,
+    "sth_file": "raw/DigiCert/cycle-1/sth.json",
+    "entries_file": "raw/DigiCert/cycle-1/entries_2275116327_2275116390.json",
+    "proof_file": "raw/DigiCert/cycle-1/proof_2275116327.json",
+    "sth_signature_verified": true,
+    "representative_inclusion_verified": true,
+    "receive_to_evidence_ready_seconds": 0.7120828999995865
+  },
+  {
+    "operator": "DigiCert",
+    "cycle": 2,
+    "start_index": 2275116391,
+    "entries_received": 64,
+    "proved_leaf_index": 2275116391,
+    "sth_file": "raw/DigiCert/cycle-2/sth.json",
+    "entries_file": "raw/DigiCert/cycle-2/entries_2275116391_2275116454.json",
+    "proof_file": "raw/DigiCert/cycle-2/proof_2275116391.json",
+    "sth_signature_verified": true,
+    "representative_inclusion_verified": true,
+    "receive_to_evidence_ready_seconds": 0.6743532999998934
+  },
+  {
+    "operator": "DigiCert",
+    "cycle": 3,
+    "start_index": 2275116455,
+    "entries_received": 64,
+    "proved_leaf_index": 2275116455,
+    "sth_file": "raw/DigiCert/cycle-3/sth.json",
+    "entries_file": "raw/DigiCert/cycle-3/entries_2275116455_2275116518.json",
+    "proof_file": "raw/DigiCert/cycle-3/proof_2275116455.json",
+    "sth_signature_verified": true,
+    "representative_inclusion_verified": true,
+    "receive_to_evidence_ready_seconds": 0.7069914999992761
+  }
+]

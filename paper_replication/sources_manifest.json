@@ -1,0 +1,86 @@
+{
+  "retrieved_at_utc": "2026-11-09T02:14:49.666775+00:00",
+  "transcription": "Counts manually transcribed from public result notices; verify against saved HTML.",
+  "selection": "Convenience subset, February to August 2016; not an exhaustive period sample.",
+  "terms": "Source pages retained for academic evidence with attribution. No new license is asserted.",
+  "documents": [
+    {
+      "ballot": "161",
+      "url": "https://cabforum.org/2016/02/12/ballot-161-notification-of-incorrect-issuance/",
+      "file": "sources/ballot-161.html",
+      "sha256": "6585fcca7048dbf5820b4fc0db4f114e5ae01f32dedef12795b331243fbb04d3",
+      "bytes": 18632
+    },
+    {
+      "ballot": "162",
+      "url": "https://cabforum.org/2016/03/16/ballot-162-sunset-of-exceptions/",
+      "file": "sources/ballot-162.html",
+      "sha256": "6f5717a64e756b27cc7395ffac172fd65f429ff16347b8d1944ec70585123f86",
+      "bytes": 17450
+    },
+    {
+      "ballot": "163",
+      "url": "https://cabforum.org/2016/03/18/ballot-163-fix-errata-in-ev-guidelines-11.2.1/",
+      "file": "sources/ballot-163.html",
+      "sha256": "3840807cfd12e443ead0bdf77bc1c1c0700a3ced30c718b97a9c6188a9e552e8",
+      "bytes": 17741
+    },
+    {
+      "ballot": "164",
+      "url": "https://cabforum.org/2016/03/31/ballot-164-certificate-serial-number-entropy/",
+      "file": "sources/ballot-164.html",
+      "sha256": "6b62dae87478ad0e05874a2695c5f240e2c9c1e3df4dad88e601550b9550146c",
+      "bytes": 19617
+    },
+    {
+      "ballot": "167",
+      "url": "https://cabforum.org/2016/04/21/ballot-167-baseline-requirements-corrections/",
+      "file": "sources/ballot-167.html",
+      "sha256": "c47b453b23e218d6b633fcab2136d6ebee2ec6028e84ad2b452e5dd6a9b0fd8c",
+      "bytes": 19501
+    },
+    {
+      "ballot": "169",
+      "url": "https://cabforum.org/2016/08/05/ballot-169-revised-validation-requirements/",
+      "file": "sources/ballot-169.html",
+      "sha256": "1f9cc5fe4f18e84f494921ec3fd2ce2014a7bfd0966ead959bc492f85ce2e95b",
+      "bytes": 27884
+    },
+    {
+      "ballot": "170",
+      "url": "https://cabforum.org/2016/06/16/ballot-170-amend-section-5.1-of-baseline-requirements/",
+      "file": "sources/ballot-170.html",
+      "sha256": "cb5826dc59df810357ec31c1545e50eb881727cd9c93424668ce15255410411c",
+      "bytes": 21077
+    },
+    {
+      "ballot": "171",
+      "url": "https://cabforum.org/2016/07/01/ballot-171-updating-the-etsi-standards-in-the-cabf-documents/",
+      "file": "sources/ballot-171.html",
+      "sha256": "e4a968c55087a6c811fb0a9641d67ed2c49bbd9c92e9854b7226781fcb1510df",
+      "bytes": 22353
+    },
+    {
+      "ballot": "173",
+      "url": "https://cabforum.org/2016/07/28/ballot-173-removal-of-requirement-to-cease-use-of-private-key-due-to-incorrect-certificate-info/",
+      "file": "sources/ballot-173.html",
+      "sha256": "be3e6e8d87c791e9aa201441a1d52982af5a2d3008bec2c03c3ec37a8b3cb36f",
+      "bytes": 18565
+    },
+    {
+      "ballot": "174",
+      "url": "https://cabforum.org/2016/08/29/ballot-174-reform-of-requirements-relating-to-conflict-with-local-laws/",
+      "file": "sources/ballot-174.html",
+      "sha256": "09f3f24141da8548511e633a110b70d5f7ae1515f7a668d1fa2879f6e2c99ed9",
+      "bytes": 19638
+    }
+  ],
+  "paper": {
+    "file": "sources/tyaf018.pdf",
+    "url": "https://academic.oup.com/cybersecurity/article/11/1/tyaf018/8225340",
+    "sha256": "0d659b925097543548ce198371e29ac1d9e4c63801fdc5066a78281deb1af4b7",
+    "license": "CC BY-NC 4.0 as printed in the PDF",
+    "relocation_note": "Identical original PDF centralized in final-term data/raw"
+  },
+  "imported_from_previous_course_work": "dt037/cuoiky/paper_replication, 2026-12-11; every HTML is rechecked by the new script"
+}

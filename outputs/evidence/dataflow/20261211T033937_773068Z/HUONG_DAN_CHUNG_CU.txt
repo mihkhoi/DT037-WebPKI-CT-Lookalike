@@ -1,0 +1,42 @@
+DT037 — BẰNG CHỨNG LUỒNG DỮ LIỆU THẬT
+
+{
+  "session": "20261211T033937_773068Z",
+  "finished_at_utc": "2026-12-11T03:40:06.960587+00:00",
+  "operators": 3,
+  "cycles": 3,
+  "signed_heads_verified": 9,
+  "entries_received_from_API": 320,
+  "representative_inclusion_proofs": 7,
+  "entries_decoded": 320,
+  "dns_name_observations": 1020,
+  "entries_committed": 320,
+  "valid_name_observations": 1020,
+  "unique_candidate_hosts": 990,
+  "policy_decisions": 5100,
+  "B2_review_hosts": 6,
+  "failed_polls": 0,
+  "trace_available": true,
+  "source_log_list_version": "100.0",
+  "historical_readonly_operators": [
+    "Google"
+  ],
+  "no_candidate_sites_contacted": true,
+  "not_a_field_accuracy_evaluation": true
+}
+
+MỞ KHI TRÌNH BÀY
+1. data_flow.png: sơ đồ có số đếm từ chính phiên API này.
+2. raw/log_list.json và selected_logs.json: nguồn log, trạng thái, khóa công khai.
+3. trace_case.json: một tên được lấy theo chỉ số, không chọn vì điểm đẹp; đọc lần lượt URL, leaf index, ngày CT, ngày nhận, tên gốc, tên đã tách và điểm từng phương án.
+4. Theo entries_file mở phản hồi gốc, dùng leaf_index - start_index để tìm đúng phần tử. SAN được đọc từ leaf đã ghi vào cây, không lấy danh tính từ extra_data.
+5. sth_file và proof_file: chữ ký STH được kiểm bằng khóa trong danh mục HTTPS; audit path chứng minh leaf đại diện nằm trong root đã ký.
+6. Chạy --verify để kiểm lại ngoại tuyến; policy_decisions.csv có điểm, lý do và cờ hàng đợi. Chưa có nhãn của người phân tích.
+
+PHẠM VI
+Đây là phiên polling ngắn với ngân sách cố định, không bảo đảm theo kịp log. Sau điểm khởi tạo ở đuôi, cursor đọc tiếp, không nhảy qua backlog.
+Google ở trạng thái readonly: các leaf là lịch sử dù API được tải hôm nay. Hai mốc ct_timestamp_utc và retrieved_at_utc được giữ riêng.
+Một leaf đại diện mỗi lô có inclusion proof. Các leaf khác chưa có proof riêng; không nói toàn bộ lô đều đã chứng minh inclusion.
+Không kiểm chữ ký danh mục log riêng, consistency/gossip, chuỗi tin cậy chứng thư hoặc nội dung website. Không suy ra giả mạo chỉ từ điểm.
+receive_to_score_seconds là thời gian từ nhận đủ lô đến quyết định, chưa gồm proof và polling. receive_to_evidence_ready_seconds gồm proof đại diện; không phải thời gian từ khi cấp chứng thư hoặc trước một cuộc tấn công.
+Dữ liệu này tách khỏi snapshot thực nghiệm. Không trộn vào test cũ hoặc đổi kết quả đã báo cáo.

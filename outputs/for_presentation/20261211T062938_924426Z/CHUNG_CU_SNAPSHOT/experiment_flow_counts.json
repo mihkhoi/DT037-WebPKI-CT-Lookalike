@@ -1,0 +1,23 @@
+{
+  "ct_entries": 3072,
+  "ct_dns_observations": 5241,
+  "ct_unique_raw_names": 4279,
+  "ct_candidates": 4205,
+  "ct_registered_groups": 352,
+  "pt_raw_urls": 42164,
+  "pt_normalized_urls": 42081,
+  "pt_hosts": 15668,
+  "known_raw_urls": 760,
+  "known_normalized_urls": 757,
+  "known_pairs": 544,
+  "strict_hosts": 466,
+  "ct_selected_hosts": {
+    "B0": 0,
+    "B1": 28,
+    "B1_U": 28,
+    "B1_S": 28,
+    "B2": 28
+  },
+  "review_cases": 94,
+  "matched_exact_hosts": 0
+}

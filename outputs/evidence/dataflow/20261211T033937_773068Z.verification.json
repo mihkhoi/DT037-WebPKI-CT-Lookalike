@@ -1,0 +1,7 @@
+{
+  "manifest_files_verified": 62,
+  "sampled_leaf_proofs_reverified": 7,
+  "signed_heads_reverified": 9,
+  "trace_recomputed": true,
+  "network_requests_during_verification": 0
+}

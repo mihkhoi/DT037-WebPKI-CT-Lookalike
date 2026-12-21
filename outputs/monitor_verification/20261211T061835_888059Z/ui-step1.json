@@ -1,0 +1,12 @@
+{
+  "errors": [],
+  "outside": [],
+  "overflow": false,
+  "entries": 27,
+  "alerts": 4,
+  "next_indices": {
+    "Google": 3501950720
+  },
+  "triage_changed_automatically_for_UI_test_only": true,
+  "research_labels_created": 0
+}

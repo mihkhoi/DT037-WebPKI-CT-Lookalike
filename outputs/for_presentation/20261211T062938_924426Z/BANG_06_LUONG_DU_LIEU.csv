@@ -1,0 +1,12 @@
+﻿stage,count,unit,description
+source_url_records,42164,URL record,All raw PhishTank snapshot records
+normalized_url_records,42081,URL record,Records supported by the frozen IDNA/PSL rules
+excluded_url_records,83,URL record,Unsupported records retained with exclusion reasons
+raw_known_target_url_records,760,URL record,Raw source targets mapped to the frozen brand catalogue
+known_target_url_records,757,URL record,Mapped target references after normalization
+excluded_known_target_url_records,3,URL record,Mapped references outside supported normalization
+known_target_pairs,544,host-brand pair,Unique normalized source-target references
+known_target_hosts,521,hostname,Hosts with at least one observed in-scope source target
+known_target_registered_clusters,470,PSL registered-domain cluster,Clusters for reference-pool uncertainty
+strict_retrieval_hosts,466,hostname,All observed normalized reports map to the same in-scope brand
+strict_registered_clusters,425,PSL registered-domain cluster,Clusters in the snapshot-unambiguous stratum

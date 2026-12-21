@@ -1,0 +1,12 @@
+{
+  "source_url": "https://ct.googleapis.com/logs/us1/argon2026h2/ct/v1/get-entries?start=3501950752&end=3501950756",
+  "requested_at_utc": "2026-12-11T03:39:46.503125+00:00",
+  "retrieved_at_utc": "2026-12-11T03:39:48.002404+00:00",
+  "status": 200,
+  "content_type": "application/json",
+  "etag": null,
+  "attempts": 1,
+  "sha256": "432bd8c3dbac4a2ba6b16917feec52f03d79f6b8ebbb51372edf5b805680da62",
+  "bytes": 31003,
+  "request_seconds_including_retries": 1.499276600000485
+}

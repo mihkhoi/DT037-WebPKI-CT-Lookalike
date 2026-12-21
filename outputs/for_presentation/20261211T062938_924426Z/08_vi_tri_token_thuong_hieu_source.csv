@@ -1,0 +1,15 @@
+﻿unit,signal_category,count,denominator
+host_source_brand_pair,registered_exact,8,544
+host_source_brand_pair,subdomain_exact,3,544
+host_source_brand_pair,registered_contains_token,16,544
+host_source_brand_pair,subdomain_contains_token,4,544
+host_source_brand_pair,url_remainder_token_only,27,544
+host_source_brand_pair,no_literal_target_token,486,544
+host_source_brand_pair,normalization_excluded,0,544
+raw_known_target_URL,registered_exact,34,760
+raw_known_target_URL,subdomain_exact,3,760
+raw_known_target_URL,registered_contains_token,17,760
+raw_known_target_URL,subdomain_contains_token,4,760
+raw_known_target_URL,url_remainder_token_only,28,760
+raw_known_target_URL,no_literal_target_token,671,760
+raw_known_target_URL,normalization_excluded,3,760

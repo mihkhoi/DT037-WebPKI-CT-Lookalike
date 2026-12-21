@@ -1,0 +1,10 @@
+{
+  "created_at_utc": "2026-12-11T03:03:07.460364+00:00",
+  "source_scoring_session": "outputs/results/20261209T162133_721002Z/policy_comparison_unicode/20261211T023559_005623Z",
+  "source_evaluation_session": "outputs/results/20261209T162133_721002Z/reference_evaluation/20261211T023621_891263Z",
+  "script_sha256": "0863b80709b7014acda2149e4a20fbb454f7082abf11b559ae2b551aa3d1b35a",
+  "selection": "first canonical DNS from first DNS-bearing frozen leaf per operator, no score selection",
+  "additional_labels_created": false,
+  "historical_leaf_proofs": 3,
+  "candidate_sites_contacted": false
+}

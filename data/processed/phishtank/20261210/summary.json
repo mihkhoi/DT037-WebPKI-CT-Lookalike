@@ -1,0 +1,12 @@
+{
+  "snapshot_id": "20261210",
+  "source": "PhishTank",
+  "source_retrieved_at_utc": "2026-12-10T01:09:38.155395+00:00",
+  "raw_feed_records": 42164,
+  "exported_url_records": 42164,
+  "unique_host_strings_before_validation": 15714,
+  "excluded_records": 0,
+  "raw_sha256": "82c6913a783537d46e40168c815abf37186b21810c76e42a7de530fba890393f",
+  "normalization_status": "not_yet_IDNA_PSL_validated",
+  "label_scope": "reported_URL_not_all_URLs_on_hostname"
+}

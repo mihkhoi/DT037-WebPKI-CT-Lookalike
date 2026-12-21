@@ -1,0 +1,12 @@
+{
+  "source_url": "https://www.gstatic.com/ct/log_list/v3/log_list.json",
+  "requested_at_utc": "2026-12-11T03:39:37.773307+00:00",
+  "retrieved_at_utc": "2026-12-11T03:39:38.280628+00:00",
+  "status": 200,
+  "content_type": "application/json",
+  "etag": null,
+  "attempts": 1,
+  "sha256": "71d865201f5391564f4f9ba36cba0c15e2b4e686dee6863b74907fb05e568a46",
+  "bytes": 69836,
+  "request_seconds_including_retries": 0.5073163999995813
+}

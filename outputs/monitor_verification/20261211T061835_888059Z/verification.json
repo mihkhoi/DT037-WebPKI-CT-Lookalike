@@ -1,0 +1,20 @@
+{
+  "checked_at_utc": "2026-12-11T06:32:16.545245+00:00",
+  "public_API_metadata_hashes_checked": 13,
+  "signed_heads_reverified": 4,
+  "inclusion_proofs_reverified": 3,
+  "growing_head_consistency_checks": 1,
+  "real_live_entries": 192,
+  "real_live_alerts": 0,
+  "real_live_process_restarts": 1,
+  "replay_entries": 320,
+  "replay_hosts": 990,
+  "replay_alerts": 6,
+  "replay_duplicates_did_not_create_alerts": true,
+  "browser_restart_preserved_cursor_and_triage": true,
+  "private_notes_excluded_from_export": true,
+  "research_labels_created": 0,
+  "browser_external_requests": 0,
+  "candidate_sites_contacted": false,
+  "mobile_body_overflow": false
+}

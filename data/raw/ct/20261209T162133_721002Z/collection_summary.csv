@@ -1,0 +1,4 @@
+﻿operator,log,state,tree_size,start_index,end_index,entries_received
+Google,Google Argon2026h2,readonly,3501950757,3501949733,3501950756,1024
+Cloudflare,Cloudflare Nimbus2026,usable,6879372203,6879371179,6879372202,1024
+DigiCert,DigiCert Wyvern2026h2,usable,2273002620,2273001596,2273002619,1024

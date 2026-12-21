@@ -1,0 +1,28 @@
+{
+  "executed_at_utc": "2026-12-10T01:24:40.159877+00:00",
+  "ct_run_id": "20261209T162133_721002Z",
+  "phishtank_snapshot_id": "20261210",
+  "threshold": 0.8,
+  "threshold_status": "illustrative_not_optimized",
+  "policies": {
+    "B0": "ASCII registration label Levenshtein",
+    "B1": "max(Levenshtein, Jaro-Winkler)",
+    "B1_S": "max(B1, exact whole subdomain-label signal)"
+  },
+  "jaro_winkler_prefix_weight": 0.1,
+  "exact_subdomain_signal": 1.0,
+  "tie_break": "maximum score, then brand name",
+  "rapidfuzz_version": "3.14.6",
+  "psl_sha256": "722081d75d499e0dda094d86342f7456bef8fac92585ce8c69d34d3ef39ca3fc",
+  "brands_sha256": "184272d6e3d2441c75543867131db101b525fd0e8271226d3ce7e947cb09574f",
+  "input_sha256": {
+    "CT": "100eb00f5bfd4358cb5002fcf02166c3d1e4cb06d38e3f3d1eedec1edb187062",
+    "PhishTank": "d3e3524b7651f9593ed63c24e168accf7c7318f3ac9ac4574409d8e504d49bc0"
+  },
+  "code_sha256": {
+    "domain_utils.py": "9fb65b666d3ef88a6fe5f63b79f6bf83187fa044cc01766e33b26d83c7ef2808",
+    "scoring_utils.py": "5c4229e139c572b9aa51aa889008af4eb3a755212fc988542459b55753a15b2d",
+    "08_compare_policies.py": "0fcf09f3f09ccd581925404b479ac54e775ca827519d93fd60c5f7d72155a157"
+  },
+  "interpretation": "Workload and score comparison; not field precision or phishing accuracy."
+}

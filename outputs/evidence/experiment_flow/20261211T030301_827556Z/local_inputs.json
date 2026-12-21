@@ -1,0 +1,9 @@
+{
+  "data/brands.csv": "184272d6e3d2441c75543867131db101b525fd0e8271226d3ce7e947cb09574f",
+  "data/raw/public_suffix_list.dat": "722081d75d499e0dda094d86342f7456bef8fac92585ce8c69d34d3ef39ca3fc",
+  "data/raw/unicode/confusables.txt": "6ed3ee967c9dfdf6677d563c9985182fbc50a2efb7d6059cd57b2e2ce18f5b92",
+  "domain_utils.py": "9fb65b666d3ef88a6fe5f63b79f6bf83187fa044cc01766e33b26d83c7ef2808",
+  "scoring_utils.py": "5c4229e139c572b9aa51aa889008af4eb3a755212fc988542459b55753a15b2d",
+  "scoring_unicode_utils.py": "51172a32a51d7439b2a4ff0e1fd93624e36dccda7974304ac2627d2e5283ba61",
+  "ct_evidence_utils.py": "6c94a98c9083e57582826aaa772ffbc5fe421db36b963471eb1720f329c4946b"
+}

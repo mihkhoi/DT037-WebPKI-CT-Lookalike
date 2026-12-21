@@ -1,0 +1,13 @@
+{
+  "eligible_observations.csv": "2c8e0dd10e1c1b5922551ee2a9eba2460eb385b5eb3c92c9186d41f8228ab816",
+  "excluded_observations.csv": "5dc9152928a714d22550f9219a7092146a660561478840556f73e81c98b55e1b",
+  "registered_protocol.json": "bcad962984c967a50af02af63ddfa74e783ee26dc4e613f6a2febce0dd5bd34d",
+  "review_packet/case_hosts.csv": "755d98b7d456c95403f63b79f4e054beaef0c4103765f49a41a9db9ef300c428",
+  "review_packet/cases.csv": "1f9202823357435fcd1622f44da579ac0e5bcedfb57445a0b0b38749a145a84d",
+  "review_packet/CT_candidate_sources.csv": "c74a5797087a07a6f3924df8a05cc26a1b52b6dea5920d8410d262061b7f74df",
+  "review_packet/group_rankings.csv": "5c20448455e920b7bf96f659ac55db4f86216862b79806f6e0d22a01e16da85f",
+  "review_packet/reviewer_A.csv": "d013c56e4a7e2935fa97717138b09001ccdbd21859c3b4db22ec2a0fc77c233f",
+  "review_packet/reviewer_B.csv": "d013c56e4a7e2935fa97717138b09001ccdbd21859c3b4db22ec2a0fc77c233f",
+  "review_packet/selection_config.json": "42f8a4b77ce60b92dccf7c5cf1f968d369bb381d0d453732c3573947c43552ea",
+  "summary.json": "8249c3f5e1ca3de27f55c13ab53df9f72a9330badda36498fa20cd43e87abaf0"
+}

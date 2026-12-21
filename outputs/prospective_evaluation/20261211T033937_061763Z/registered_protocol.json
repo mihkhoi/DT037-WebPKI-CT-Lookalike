@@ -1,0 +1,42 @@
+{
+  "registered_at_utc": "2026-12-11T03:39:37.061763+00:00",
+  "seed": 20261211,
+  "threshold": 0.8,
+  "top_k": [
+    10,
+    25,
+    50
+  ],
+  "cycles": 3,
+  "budget_per_log_per_cycle": 64,
+  "policies": [
+    "B0",
+    "B1",
+    "B1_U",
+    "B1_S",
+    "B2"
+  ],
+  "exclusions": [
+    "not usable",
+    "leaf before registration",
+    "future clock outlier",
+    "development registered-domain group"
+  ],
+  "labels": "not created; two independent human forms required by current primary protocol",
+  "input_sha256": {
+    "domain_utils.py": "9fb65b666d3ef88a6fe5f63b79f6bf83187fa044cc01766e33b26d83c7ef2808",
+    "scoring_utils.py": "5c4229e139c572b9aa51aa889008af4eb3a755212fc988542459b55753a15b2d",
+    "scoring_unicode_utils.py": "51172a32a51d7439b2a4ff0e1fd93624e36dccda7974304ac2627d2e5283ba61",
+    "prepare_ct_review.py": "1b02ff5e4de53c52858645c9660cde953a3a3428ea4844a3b434d979f5593407",
+    "data/brands.csv": "184272d6e3d2441c75543867131db101b525fd0e8271226d3ce7e947cb09574f",
+    "data/raw/public_suffix_list.dat": "722081d75d499e0dda094d86342f7456bef8fac92585ce8c69d34d3ef39ca3fc",
+    "data/raw/unicode/confusables.txt": "6ed3ee967c9dfdf6677d563c9985182fbc50a2efb7d6059cd57b2e2ce18f5b92",
+    "docs/CT_REVIEW_GUIDE.md": "d14ea0d620815a67c9e607c1896164d4ec838e80ba2d5ec1c41780f0efd41609",
+    "docs/METHOD_AND_PROTOCOL.md": "06f5da73ee631f7582e9b2c27ec2467e11848759d0c56be9ea0d262bf299dfa4",
+    "data/processed/20261209T162133_721002Z/candidates.csv": "100eb00f5bfd4358cb5002fcf02166c3d1e4cb06d38e3f3d1eedec1edb187062",
+    "data/processed/phishtank/20261210/phishtank_hosts.csv": "d3e3524b7651f9593ed63c24e168accf7c7318f3ac9ac4574409d8e504d49bc0"
+  },
+  "script_sha256": "48d6d5cc94bc01eee9d3db64b5a95673b33102d9c81ba34f18b07cf69a8fc02c",
+  "collected": false,
+  "quality_metrics": null
+}
